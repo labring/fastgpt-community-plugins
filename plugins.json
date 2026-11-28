@@ -194,6 +194,17 @@
       "latestPublishEvent": "events/2026-07-15/contentful-0.1.0-20260715115403145-published.json"
     },
     {
+      "pluginId": "contextSearch",
+      "version": "0.1.0",
+      "type": "tool",
+      "source": "https://github.com/mrmps/fastgpt-plugin-context-search",
+      "commit": "798d29d708c16cd1f1bcfc3b18a7684e0bd4309b",
+      "submodule": "packages/tools/contextSearch",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "crawlee",
       "version": "0.1.0",
       "type": "tool",

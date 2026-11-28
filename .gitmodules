@@ -63,6 +63,10 @@
 	path = packages/tools/contentful
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-contentful.git
 
+[submodule "packages/tools/contextSearch"]
+	path = packages/tools/contextSearch
+	url = https://github.com/mrmps/fastgpt-plugin-context-search.git
+
 [submodule "packages/tools/crawlee"]
 	path = packages/tools/crawlee
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-crawlee.git
