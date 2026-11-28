@@ -198,7 +198,7 @@
       "version": "0.1.0",
       "type": "tool",
       "source": "https://github.com/mrmps/fastgpt-plugin-context-search",
-      "commit": "798d29d708c16cd1f1bcfc3b18a7684e0bd4309b",
+      "commit": "f6668af88f2a7bd1204c026d7a4e6bacdc197797",
       "submodule": "packages/tools/contextSearch",
       "path": ".",
       "status": "pending",
