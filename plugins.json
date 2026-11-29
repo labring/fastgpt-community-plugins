@@ -3,10 +3,10 @@
   "plugins": [
     {
       "pluginId": "acedataAceMusic",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/ACEMusicFastGPT.git",
-      "commit": "2c1fc93a5828e04a8244e88146c46ae74b8dd7c6",
+      "commit": "310eb549beaa7baa43c3d429b1f3b33fe460e2f8",
       "submodule": "packages/tools/acedataAceMusic",
       "path": ".",
       "status": "pending",
