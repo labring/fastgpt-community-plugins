@@ -3,10 +3,10 @@
   "plugins": [
     {
       "pluginId": "acedataWan",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/WanFastGPT",
-      "commit": "bc3435033de1e858705ae9c40d432fa3f87b05a3",
+      "commit": "10c44728a5018228b8984806a8dda46d91040542",
       "submodule": "packages/tools/acedataWan",
       "path": ".",
       "status": "pending",
