@@ -3,10 +3,10 @@
   "plugins": [
     {
       "pluginId": "acedataFlux",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/FluxFastGPT",
-      "commit": "a1e594d2d96cfeb1936dcca9773d2dd6e1d9c102",
+      "commit": "96051c553cbc391cd95fe26bf46ee1d9338cd97f",
       "submodule": "packages/tools/acedataFlux",
       "path": ".",
       "status": "pending",
