@@ -3,10 +3,10 @@
   "plugins": [
     {
       "pluginId": "acedataGptImage",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/GPTImageFastGPT",
-      "commit": "6c7a1299ae3ce50d6609b35baf0539508ea8eb19",
+      "commit": "ab9ec29418f5415f2b357708999dfb0917a94817",
       "submodule": "packages/tools/acedataGptImage",
       "path": ".",
       "status": "pending",
