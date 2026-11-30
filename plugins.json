@@ -3,10 +3,10 @@
   "plugins": [
     {
       "pluginId": "acedataGrok",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/GrokFastGPT",
-      "commit": "af90cfc42d09d540e012308c688d39fea8851ed9",
+      "commit": "b5bcec41217ea70c3a13d8dfc7218958e43b4874",
       "submodule": "packages/tools/acedataGrok",
       "path": ".",
       "status": "pending",
