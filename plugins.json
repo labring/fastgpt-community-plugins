@@ -3,10 +3,10 @@
   "plugins": [
     {
       "pluginId": "acedataNanoBanana",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/NanoBananaFastGPT",
-      "commit": "ed0d38581519321f1820bc464933944d5cb39fca",
+      "commit": "2e44a964ce18aef5048d8c7da387ecfa1e5f22dc",
       "submodule": "packages/tools/acedataNanoBanana",
       "path": ".",
       "status": "pending",
