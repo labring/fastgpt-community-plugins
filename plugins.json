@@ -3,10 +3,10 @@
   "plugins": [
     {
       "pluginId": "acedataVeo",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/VeoFastGPT",
-      "commit": "b0412316ce76b898742ddcbea73770e2f1ca6de8",
+      "commit": "5fa71e1b025d9e13fe68a437d44610e9482d172e",
       "submodule": "packages/tools/acedataVeo",
       "path": ".",
       "status": "pending",
