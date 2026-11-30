@@ -3,10 +3,10 @@
   "plugins": [
     {
       "pluginId": "acedataFaceTransform",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/FaceTransformFastGPT",
-      "commit": "974bcfe802915ffddb83081c5afa9d08dab06d96",
+      "commit": "ebd2f511e72931e1e00c087742cdb0c788bc371b",
       "submodule": "packages/tools/acedataFaceTransform",
       "path": ".",
       "status": "pending",
