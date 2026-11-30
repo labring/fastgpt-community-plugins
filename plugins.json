@@ -3,10 +3,10 @@
   "plugins": [
     {
       "pluginId": "acedataSeedance",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/SeedanceFastGPT",
-      "commit": "c2e3083e25b435d33022af010723d7bd17725f7b",
+      "commit": "f811d79d167868706f0652914204cdee714a017e",
       "submodule": "packages/tools/acedataSeedance",
       "path": ".",
       "status": "pending",
