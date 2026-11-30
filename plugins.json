@@ -3,10 +3,10 @@
   "plugins": [
     {
       "pluginId": "acedataGoogleSearch",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/GoogleSearchFastGPT",
-      "commit": "956f26f868fb8847965ae2577427ace786ccc874",
+      "commit": "a755bb63993576019ae39b80c37d531011a15316",
       "submodule": "packages/tools/acedataGoogleSearch",
       "path": ".",
       "status": "pending",
