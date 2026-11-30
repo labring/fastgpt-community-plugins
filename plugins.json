@@ -3,10 +3,10 @@
   "plugins": [
     {
       "pluginId": "acedataQwenImage",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/QwenImageFastGPT",
-      "commit": "8b35edcbdc06f9206197f5b096958b57d009f68c",
+      "commit": "a29b399ef7bae01238f38e559bb5e3155802c4aa",
       "submodule": "packages/tools/acedataQwenImage",
       "path": ".",
       "status": "pending",
