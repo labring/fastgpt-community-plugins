@@ -3,10 +3,10 @@
   "plugins": [
     {
       "pluginId": "acedataFishAudio",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/FishAudioFastGPT",
-      "commit": "c534674f172eaf05aaa5a6a8de7fba72966ba69c",
+      "commit": "9443e468116546611c7c2687b887b5c5f402a8a4",
       "submodule": "packages/tools/acedataFishAudio",
       "path": ".",
       "status": "pending",
