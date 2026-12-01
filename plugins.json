@@ -69,8 +69,9 @@
       "commit": "4a85ebf364f2d568055eaba7e56729a9fb400c58",
       "submodule": "packages/tools/acedataSeedream",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataSeedream-0.2.3-20261201072211422-published.json"
     },
     {
       "pluginId": "acedataSuno",
