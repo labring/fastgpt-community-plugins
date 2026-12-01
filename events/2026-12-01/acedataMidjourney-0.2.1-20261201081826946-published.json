@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataMidjourney",
+  "version": "0.2.1",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/MidjourneyFastGPT",
+    "commit": "3c6c84960edf2aae021cc80f4939484bbe446e16",
+    "submodule": "packages/tools/acedataMidjourney",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataMidjourney.pkg",
+    "sha256": "3cd77e5e45c1ef42d1b5beabeefe09b12de1e5af6b57b4c6d9b38c8fdd4fabd4",
+    "sizeBytes": 584267
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-01T08:18:26.946Z"
+}
