@@ -129,8 +129,9 @@
       "commit": "5fa71e1b025d9e13fe68a437d44610e9482d172e",
       "submodule": "packages/tools/acedataVeo",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataVeo-0.2.3-20261201075941742-published.json"
     },
     {
       "pluginId": "activeCampaign",
