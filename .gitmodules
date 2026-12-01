@@ -1,6 +1,54 @@
+[submodule "packages/tools/acedataAceMusic"]
+	path = packages/tools/acedataAceMusic
+	url = https://github.com/AceDataCloud/ACEMusicFastGPT.git
+
+[submodule "packages/tools/acedataFaceTransform"]
+	path = packages/tools/acedataFaceTransform
+	url = https://github.com/AceDataCloud/FaceTransformFastGPT.git
+
+[submodule "packages/tools/acedataFishAudio"]
+	path = packages/tools/acedataFishAudio
+	url = https://github.com/AceDataCloud/FishAudioFastGPT.git
+
+[submodule "packages/tools/acedataGoogleSearch"]
+	path = packages/tools/acedataGoogleSearch
+	url = https://github.com/AceDataCloud/GoogleSearchFastGPT.git
+
+[submodule "packages/tools/acedataGptImage"]
+	path = packages/tools/acedataGptImage
+	url = https://github.com/AceDataCloud/GPTImageFastGPT.git
+
+[submodule "packages/tools/acedataGrok"]
+	path = packages/tools/acedataGrok
+	url = https://github.com/AceDataCloud/GrokFastGPT.git
+
+[submodule "packages/tools/acedataHappyHorse"]
+	path = packages/tools/acedataHappyHorse
+	url = https://github.com/AceDataCloud/HappyHorseFastGPT.git
+
 [submodule "packages/tools/acedataMiniMax"]
 	path = packages/tools/acedataMiniMax
 	url = https://github.com/AceDataCloud/MiniMaxFastGPT.git
+
+[submodule "packages/tools/acedataQwenImage"]
+	path = packages/tools/acedataQwenImage
+	url = https://github.com/AceDataCloud/QwenImageFastGPT.git
+
+[submodule "packages/tools/acedataSeedance"]
+	path = packages/tools/acedataSeedance
+	url = https://github.com/AceDataCloud/SeedanceFastGPT.git
+
+[submodule "packages/tools/acedataSeedream"]
+	path = packages/tools/acedataSeedream
+	url = https://github.com/AceDataCloud/SeedreamFastGPT.git
+
+[submodule "packages/tools/acedataSuno"]
+	path = packages/tools/acedataSuno
+	url = https://github.com/AceDataCloud/SunoFastGPT.git
+
+[submodule "packages/tools/acedataVeo"]
+	path = packages/tools/acedataVeo
+	url = https://github.com/AceDataCloud/VeoFastGPT.git
 
 [submodule "packages/tools/activeCampaign"]
 	path = packages/tools/activeCampaign
@@ -86,6 +134,10 @@
 [submodule "packages/tools/deepSeekSearch"]
 	path = packages/tools/deepSeekSearch
 	url = https://github.com/c121914yu/fastgpt-plugin-deepseek-search.git
+
+[submodule "packages/tools/deepSeekTools"]
+	path = packages/tools/deepSeekTools
+	url = https://github.com/c121914yu/fastgpt-plugin-deepseek-tools.git
 
 [submodule "packages/tools/discord"]
 	path = packages/tools/discord
