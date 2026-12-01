@@ -177,9 +177,9 @@
       "commit": "9ebbe97413f0824504a6f472ceaf32c8840c61e3",
       "submodule": "packages/tools/acedataNanoBanana",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-01/acedataNanoBanana-0.2.4-20261201083610305-published.json"
+      "latestPublishEvent": "events/2026-12-01/acedataNanoBanana-0.2.5-20261201233353601-published.json"
     },
     {
       "pluginId": "acedataQwenImage",
