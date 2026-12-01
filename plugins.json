@@ -69,8 +69,9 @@
       "commit": "81b5ef4203232170e36ca6b09a57013a4fb592aa",
       "submodule": "packages/tools/acedataHappyHorse",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataHappyHorse-0.2.4-20261201073046073-published.json"
     },
     {
       "pluginId": "acedataSeedream",
