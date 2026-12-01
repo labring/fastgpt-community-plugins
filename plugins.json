@@ -111,13 +111,13 @@
     },
     {
       "pluginId": "acedataMidjourney",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/MidjourneyFastGPT",
-      "commit": "3c6c84960edf2aae021cc80f4939484bbe446e16",
+      "commit": "dc22b2d98fcd18c8d99fb4efda25c8ed2065fb80",
       "submodule": "packages/tools/acedataMidjourney",
       "path": ".",
-      "status": "active",
+      "status": "pending",
       "support": "community",
       "latestPublishEvent": "events/2026-12-01/acedataMidjourney-0.2.1-20261201081826946-published.json"
     },
