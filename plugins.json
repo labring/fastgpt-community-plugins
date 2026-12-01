@@ -14,6 +14,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataAceMusic-0.2.1-20261201030241758-published.json"
     },
     {
+      "pluginId": "acedataGoogleSearch",
+      "version": "0.1.2",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/GoogleSearchFastGPT",
+      "commit": "a755bb63993576019ae39b80c37d531011a15316",
+      "submodule": "packages/tools/acedataGoogleSearch",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "activeCampaign",
       "version": "0.1.0",
       "type": "tool",
