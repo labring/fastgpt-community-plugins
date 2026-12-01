@@ -21,8 +21,9 @@
       "commit": "097fb5b9ee77be9e6f84e530e418f4e5059caf5e",
       "submodule": "packages/tools/acedataDeepSeek",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataDeepSeek-0.1.0-20261201225516358-published.json"
     },
     {
       "pluginId": "acedataFaceTransform",
