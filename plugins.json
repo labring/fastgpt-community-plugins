@@ -237,9 +237,9 @@
       "commit": "4d84ded15256b7bd98974b0aa3ab3b973ce32a85",
       "submodule": "packages/tools/acedataSuno",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-01/acedataSuno-0.2.3-20261201065850556-published.json"
+      "latestPublishEvent": "events/2026-12-01/acedataSuno-0.2.4-20261201233753312-published.json"
     },
     {
       "pluginId": "acedataTripo",
