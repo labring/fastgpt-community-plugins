@@ -105,8 +105,9 @@
       "commit": "f26241e41d0fc82172dd30760074b649dfb69fc0",
       "submodule": "packages/tools/acedataMiniMax",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataMiniMax-0.2.3-20261201082610241-published.json"
     },
     {
       "pluginId": "acedataQwenImage",
