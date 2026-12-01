@@ -117,9 +117,9 @@
       "commit": "077fd6dd6e6ca1aab93e1b21e58c9a857d067cdb",
       "submodule": "packages/tools/acedataHappyHorse",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-01/acedataHappyHorse-0.2.4-20261201073046073-published.json"
+      "latestPublishEvent": "events/2026-12-01/acedataHappyHorse-0.2.5-20261201233942355-published.json"
     },
     {
       "pluginId": "acedataKling",
