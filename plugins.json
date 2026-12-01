@@ -189,8 +189,9 @@
       "commit": "b368225fdf8ec75d084f413b8ee6bfce8a5bc43b",
       "submodule": "packages/tools/acedataShortUrl",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataShortUrl-0.1.0-20261201214826597-published.json"
     },
     {
       "pluginId": "acedataSuno",
