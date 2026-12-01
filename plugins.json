@@ -81,8 +81,9 @@
       "commit": "a29b399ef7bae01238f38e559bb5e3155802c4aa",
       "submodule": "packages/tools/acedataQwenImage",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataQwenImage-0.2.2-20261201075053777-published.json"
     },
     {
       "pluginId": "acedataSeedance",
