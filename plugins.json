@@ -69,8 +69,9 @@
       "commit": "b5bcec41217ea70c3a13d8dfc7218958e43b4874",
       "submodule": "packages/tools/acedataGrok",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataGrok-0.2.2-20261201080937560-published.json"
     },
     {
       "pluginId": "acedataHappyHorse",
