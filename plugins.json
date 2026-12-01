@@ -135,13 +135,13 @@
     },
     {
       "pluginId": "acedataLocalization",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/LocalizationFastGPT",
-      "commit": "8e3844cb52903ca4a49ca1a0ca03658d5f78b8f3",
+      "commit": "71e7f8b76456a6fde7de2a91f95a161c6a7b5749",
       "submodule": "packages/tools/acedataLocalization",
       "path": ".",
-      "status": "active",
+      "status": "pending",
       "support": "community",
       "latestPublishEvent": "events/2026-12-01/acedataLocalization-0.1.0-20261201215247897-published.json"
     },
