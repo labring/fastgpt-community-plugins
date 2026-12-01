@@ -9,8 +9,9 @@
       "commit": "34b6404a49f2ee2d6a52597e8af91997fada6e2e",
       "submodule": "packages/tools/acedataAceMusic",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataAceMusic-0.2.1-20261201030241758-published.json"
     },
     {
       "pluginId": "activeCampaign",
