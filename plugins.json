@@ -182,6 +182,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataSeedream-0.2.3-20261201072211422-published.json"
     },
     {
+      "pluginId": "acedataShortUrl",
+      "version": "0.1.0",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/ShortURLFastGPT",
+      "commit": "b368225fdf8ec75d084f413b8ee6bfce8a5bc43b",
+      "submodule": "packages/tools/acedataShortUrl",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "acedataSuno",
       "version": "0.2.3",
       "type": "tool",
