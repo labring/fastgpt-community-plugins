@@ -50,6 +50,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataFlux-0.2.3-20261201092314679-published.json"
     },
     {
+      "pluginId": "acedataGlm",
+      "version": "0.1.0",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/GLMFastGPT",
+      "commit": "2685d8fbd82a2da69fef18e65ac53363772c65da",
+      "submodule": "packages/tools/acedataGlm",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "acedataGoogleSearch",
       "version": "0.1.2",
       "type": "tool",
