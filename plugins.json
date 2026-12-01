@@ -219,13 +219,13 @@
     },
     {
       "pluginId": "acedataShortUrl",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/ShortURLFastGPT",
-      "commit": "b368225fdf8ec75d084f413b8ee6bfce8a5bc43b",
+      "commit": "0502ec514ece68987945ed4b374c27e5ba635293",
       "submodule": "packages/tools/acedataShortUrl",
       "path": ".",
-      "status": "active",
+      "status": "pending",
       "support": "community",
       "latestPublishEvent": "events/2026-12-01/acedataShortUrl-0.1.0-20261201214826597-published.json"
     },
