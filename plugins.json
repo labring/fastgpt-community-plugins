@@ -570,7 +570,7 @@
       "version": "0.1.0",
       "type": "tool",
       "source": "https://github.com/promptefficiently/fastgpt-plugin-promptEfficiently",
-      "commit": "bf2fcddc3f8651939ce6956531fc9f6819e80990",
+      "commit": "13cea532135d13b29de291f35b3fd85bb3f48a38",
       "submodule": "packages/tools/promptEfficiently",
       "path": ".",
       "status": "pending",
