@@ -74,6 +74,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataHappyHorse-0.2.4-20261201073046073-published.json"
     },
     {
+      "pluginId": "acedataSeedance",
+      "version": "0.2.5",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/SeedanceFastGPT",
+      "commit": "8a9694a3955ac77523b3094a9cfb8ffbbc5d5ed3",
+      "submodule": "packages/tools/acedataSeedance",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "acedataSeedream",
       "version": "0.2.3",
       "type": "tool",
