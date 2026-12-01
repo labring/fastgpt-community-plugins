@@ -70,6 +70,10 @@
 	path = packages/tools/acedataSuno
 	url = https://github.com/AceDataCloud/SunoFastGPT.git
 
+[submodule "packages/tools/acedataTripo"]
+	path = packages/tools/acedataTripo
+	url = https://github.com/AceDataCloud/TripoFastGPT.git
+
 [submodule "packages/tools/acedataVeo"]
 	path = packages/tools/acedataVeo
 	url = https://github.com/AceDataCloud/VeoFastGPT.git
