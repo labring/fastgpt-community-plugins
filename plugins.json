@@ -177,8 +177,9 @@
       "commit": "3a92c1789631f1da18f97fb338c099305c66107c",
       "submodule": "packages/tools/acedataWan",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataWan-0.2.4-20261201083339746-published.json"
     },
     {
       "pluginId": "activeCampaign",
