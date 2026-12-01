@@ -213,9 +213,9 @@
       "commit": "8913aae545e6c19211bf3d7612f466c8ce3013e9",
       "submodule": "packages/tools/acedataSeedream",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-01/acedataSeedream-0.2.3-20261201072211422-published.json"
+      "latestPublishEvent": "events/2026-12-01/acedataSeedream-0.2.4-20261201235805904-published.json"
     },
     {
       "pluginId": "acedataShortUrl",
