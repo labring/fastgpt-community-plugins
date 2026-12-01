@@ -26,6 +26,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataFaceTransform-0.1.1-20261201064856565-published.json"
     },
     {
+      "pluginId": "acedataFishAudio",
+      "version": "0.2.2",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/FishAudioFastGPT",
+      "commit": "9443e468116546611c7c2687b887b5c5f402a8a4",
+      "submodule": "packages/tools/acedataFishAudio",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "acedataGoogleSearch",
       "version": "0.1.2",
       "type": "tool",
