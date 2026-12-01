@@ -111,13 +111,13 @@
     },
     {
       "pluginId": "acedataHappyHorse",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/HappyHorseFastGPT",
-      "commit": "81b5ef4203232170e36ca6b09a57013a4fb592aa",
+      "commit": "077fd6dd6e6ca1aab93e1b21e58c9a857d067cdb",
       "submodule": "packages/tools/acedataHappyHorse",
       "path": ".",
-      "status": "active",
+      "status": "pending",
       "support": "community",
       "latestPublishEvent": "events/2026-12-01/acedataHappyHorse-0.2.4-20261201073046073-published.json"
     },
