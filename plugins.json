@@ -74,6 +74,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataHappyHorse-0.2.4-20261201073046073-published.json"
     },
     {
+      "pluginId": "acedataQwenImage",
+      "version": "0.2.2",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/QwenImageFastGPT",
+      "commit": "a29b399ef7bae01238f38e559bb5e3155802c4aa",
+      "submodule": "packages/tools/acedataQwenImage",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "acedataSeedance",
       "version": "0.2.5",
       "type": "tool",

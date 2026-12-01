@@ -22,6 +22,10 @@
 	path = packages/tools/acedataHappyHorse
 	url = https://github.com/AceDataCloud/HappyHorseFastGPT.git
 
+[submodule "packages/tools/acedataQwenImage"]
+	path = packages/tools/acedataQwenImage
+	url = https://github.com/AceDataCloud/QwenImageFastGPT.git
+
 [submodule "packages/tools/acedataSeedance"]
 	path = packages/tools/acedataSeedance
 	url = https://github.com/AceDataCloud/SeedanceFastGPT.git
