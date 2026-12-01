@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataFaceTransform",
+  "version": "0.1.1",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/FaceTransformFastGPT",
+    "commit": "ebd2f511e72931e1e00c087742cdb0c788bc371b",
+    "submodule": "packages/tools/acedataFaceTransform",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataFaceTransform.pkg",
+    "sha256": "2b23728dd1ada5af87980a8adcf85b411258f8b39a8c8d02ffd046d38796a030",
+    "sizeBytes": 328353
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-01T06:48:56.565Z"
+}
