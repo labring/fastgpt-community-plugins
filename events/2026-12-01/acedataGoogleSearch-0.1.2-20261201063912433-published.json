@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataGoogleSearch",
+  "version": "0.1.2",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/GoogleSearchFastGPT",
+    "commit": "a755bb63993576019ae39b80c37d531011a15316",
+    "submodule": "packages/tools/acedataGoogleSearch",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataGoogleSearch.pkg",
+    "sha256": "11f8023195aaef3cd5a399a9b0d7a189a135e823073ce8ff17d1f32601e0bb4d",
+    "sizeBytes": 554485
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-01T06:39:12.433Z"
+}

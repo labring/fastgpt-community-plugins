@@ -1,6 +1,30 @@
+[submodule "packages/tools/acedataAceMusic"]
+	path = packages/tools/acedataAceMusic
+	url = https://github.com/AceDataCloud/ACEMusicFastGPT.git
+
+[submodule "packages/tools/acedataFaceTransform"]
+	path = packages/tools/acedataFaceTransform
+	url = https://github.com/AceDataCloud/FaceTransformFastGPT.git
+
+[submodule "packages/tools/acedataFishAudio"]
+	path = packages/tools/acedataFishAudio
+	url = https://github.com/AceDataCloud/FishAudioFastGPT.git
+
+[submodule "packages/tools/acedataGoogleSearch"]
+	path = packages/tools/acedataGoogleSearch
+	url = https://github.com/AceDataCloud/GoogleSearchFastGPT.git
+
+[submodule "packages/tools/acedataGptImage"]
+	path = packages/tools/acedataGptImage
+	url = https://github.com/AceDataCloud/GPTImageFastGPT.git
+
 [submodule "packages/tools/acedataSeedance"]
 	path = packages/tools/acedataSeedance
 	url = https://github.com/AceDataCloud/SeedanceFastGPT.git
+
+[submodule "packages/tools/acedataSuno"]
+	path = packages/tools/acedataSuno
+	url = https://github.com/AceDataCloud/SunoFastGPT.git
 
 [submodule "packages/tools/activeCampaign"]
 	path = packages/tools/activeCampaign
@@ -86,6 +110,10 @@
 [submodule "packages/tools/deepSeekSearch"]
 	path = packages/tools/deepSeekSearch
 	url = https://github.com/c121914yu/fastgpt-plugin-deepseek-search.git
+
+[submodule "packages/tools/deepSeekTools"]
+	path = packages/tools/deepSeekTools
+	url = https://github.com/c121914yu/fastgpt-plugin-deepseek-tools.git
 
 [submodule "packages/tools/discord"]
 	path = packages/tools/discord

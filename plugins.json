@@ -2,15 +2,87 @@
   "version": 1,
   "plugins": [
     {
+      "pluginId": "acedataAceMusic",
+      "version": "0.2.1",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/ACEMusicFastGPT.git",
+      "commit": "34b6404a49f2ee2d6a52597e8af91997fada6e2e",
+      "submodule": "packages/tools/acedataAceMusic",
+      "path": ".",
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataAceMusic-0.2.1-20261201030241758-published.json"
+    },
+    {
+      "pluginId": "acedataFaceTransform",
+      "version": "0.1.1",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/FaceTransformFastGPT",
+      "commit": "ebd2f511e72931e1e00c087742cdb0c788bc371b",
+      "submodule": "packages/tools/acedataFaceTransform",
+      "path": ".",
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataFaceTransform-0.1.1-20261201064856565-published.json"
+    },
+    {
+      "pluginId": "acedataFishAudio",
+      "version": "0.2.2",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/FishAudioFastGPT",
+      "commit": "9443e468116546611c7c2687b887b5c5f402a8a4",
+      "submodule": "packages/tools/acedataFishAudio",
+      "path": ".",
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataFishAudio-0.2.2-20261201071443827-published.json"
+    },
+    {
+      "pluginId": "acedataGoogleSearch",
+      "version": "0.1.2",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/GoogleSearchFastGPT",
+      "commit": "a755bb63993576019ae39b80c37d531011a15316",
+      "submodule": "packages/tools/acedataGoogleSearch",
+      "path": ".",
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataGoogleSearch-0.1.2-20261201063912433-published.json"
+    },
+    {
+      "pluginId": "acedataGptImage",
+      "version": "0.2.5",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/GPTImageFastGPT",
+      "commit": "c8608c223fb18a4756138d5906485c4f8ffa2644",
+      "submodule": "packages/tools/acedataGptImage",
+      "path": ".",
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataGptImage-0.2.5-20261201070535363-published.json"
+    },
+    {
       "pluginId": "acedataSeedance",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/SeedanceFastGPT",
-      "commit": "f811d79d167868706f0652914204cdee714a017e",
+      "commit": "8a9694a3955ac77523b3094a9cfb8ffbbc5d5ed3",
       "submodule": "packages/tools/acedataSeedance",
       "path": ".",
       "status": "pending",
       "support": "community"
+    },
+    {
+      "pluginId": "acedataSuno",
+      "version": "0.2.3",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/SunoFastGPT",
+      "commit": "4c5e97bd0efdb5d08c8b0ebd1201d19a26b53167",
+      "submodule": "packages/tools/acedataSuno",
+      "path": ".",
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataSuno-0.2.3-20261201065850556-published.json"
     },
     {
       "pluginId": "activeCampaign",
@@ -254,15 +326,27 @@
     },
     {
       "pluginId": "deepSeekSearch",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "type": "tool",
       "source": "https://github.com/c121914yu/fastgpt-plugin-deepseek-search",
-      "commit": "4152d4875ed5a54b7a52ee8c576267653edb7218",
+      "commit": "77333ab8228126b6ebae101eb366e4f8179c870e",
       "submodule": "packages/tools/deepSeekSearch",
       "path": ".",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-10-29/deepSeekSearch-0.1.0-20261029102707038-published.json"
+      "latestPublishEvent": "events/2026-12-01/deepSeekSearch-0.1.1-20261201024523289-published.json"
+    },
+    {
+      "pluginId": "deepSeekTools",
+      "version": "1.0.0",
+      "type": "tool",
+      "source": "https://github.com/c121914yu/fastgpt-plugin-deepseek-tools",
+      "commit": "3ce0e7d420b2edc0221249014f01cf1cd9e75324",
+      "submodule": "packages/tools/deepSeekTools",
+      "path": ".",
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/deepSeekTools-1.0.0-20261201024057267-published.json"
     },
     {
       "pluginId": "discord",
