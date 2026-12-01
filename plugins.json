@@ -62,6 +62,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataGptImage-0.2.5-20261201070535363-published.json"
     },
     {
+      "pluginId": "acedataSeedream",
+      "version": "0.2.3",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/SeedreamFastGPT",
+      "commit": "4a85ebf364f2d568055eaba7e56729a9fb400c58",
+      "submodule": "packages/tools/acedataSeedream",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "acedataSuno",
       "version": "0.2.3",
       "type": "tool",
