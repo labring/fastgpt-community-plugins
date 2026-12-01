@@ -122,6 +122,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataSuno-0.2.3-20261201065850556-published.json"
     },
     {
+      "pluginId": "acedataVeo",
+      "version": "0.2.3",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/VeoFastGPT",
+      "commit": "5fa71e1b025d9e13fe68a437d44610e9482d172e",
+      "submodule": "packages/tools/acedataVeo",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "activeCampaign",
       "version": "0.1.0",
       "type": "tool",
