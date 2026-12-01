@@ -45,8 +45,9 @@
       "commit": "3fe9f84825336ee603c0c10b5d3a15cb717e3a7c",
       "submodule": "packages/tools/acedataFlux",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataFlux-0.2.3-20261201092314679-published.json"
     },
     {
       "pluginId": "acedataGoogleSearch",
