@@ -2,6 +2,17 @@
   "version": 1,
   "plugins": [
     {
+      "pluginId": "acedataAceMusic",
+      "version": "0.2.1",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/ACEMusicFastGPT.git",
+      "commit": "34b6404a49f2ee2d6a52597e8af91997fada6e2e",
+      "submodule": "packages/tools/acedataAceMusic",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "activeCampaign",
       "version": "0.1.0",
       "type": "tool",
