@@ -93,8 +93,9 @@
       "commit": "3c6c84960edf2aae021cc80f4939484bbe446e16",
       "submodule": "packages/tools/acedataMidjourney",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataMidjourney-0.2.1-20261201081826946-published.json"
     },
     {
       "pluginId": "acedataQwenImage",
