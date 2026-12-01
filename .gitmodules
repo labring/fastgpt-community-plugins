@@ -34,6 +34,10 @@
 	path = packages/tools/acedataKling
 	url = https://github.com/AceDataCloud/KlingFastGPT.git
 
+[submodule "packages/tools/acedataLocalization"]
+	path = packages/tools/acedataLocalization
+	url = https://github.com/AceDataCloud/LocalizationFastGPT.git
+
 [submodule "packages/tools/acedataMidjourney"]
 	path = packages/tools/acedataMidjourney
 	url = https://github.com/AceDataCloud/MidjourneyFastGPT.git
