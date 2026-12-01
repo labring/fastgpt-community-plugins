@@ -57,8 +57,9 @@
       "commit": "2685d8fbd82a2da69fef18e65ac53363772c65da",
       "submodule": "packages/tools/acedataGlm",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataGlm-0.1.0-20261201225045393-published.json"
     },
     {
       "pluginId": "acedataGoogleSearch",
