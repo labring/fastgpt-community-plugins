@@ -38,6 +38,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataGoogleSearch-0.1.2-20261201063912433-published.json"
     },
     {
+      "pluginId": "acedataGptImage",
+      "version": "0.2.5",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/GPTImageFastGPT",
+      "commit": "c8608c223fb18a4756138d5906485c4f8ffa2644",
+      "submodule": "packages/tools/acedataGptImage",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "acedataSuno",
       "version": "0.2.3",
       "type": "tool",
