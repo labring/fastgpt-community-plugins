@@ -225,8 +225,9 @@
       "commit": "57155b4215c8613daef45929882b355beda4f423",
       "submodule": "packages/tools/acedataTripo",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataTripo-0.1.0-20261201221118528-published.json"
     },
     {
       "pluginId": "acedataVeo",
