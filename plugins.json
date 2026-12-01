@@ -49,6 +49,17 @@
       "support": "community"
     },
     {
+      "pluginId": "acedataSuno",
+      "version": "0.2.3",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/SunoFastGPT",
+      "commit": "4c5e97bd0efdb5d08c8b0ebd1201d19a26b53167",
+      "submodule": "packages/tools/acedataSuno",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "activeCampaign",
       "version": "0.1.0",
       "type": "tool",
