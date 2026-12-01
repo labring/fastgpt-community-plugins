@@ -2,6 +2,10 @@
 	path = packages/tools/acedataAceMusic
 	url = https://github.com/AceDataCloud/ACEMusicFastGPT.git
 
+[submodule "packages/tools/acedataDeepSeek"]
+	path = packages/tools/acedataDeepSeek
+	url = https://github.com/AceDataCloud/DeepSeekFastGPT.git
+
 [submodule "packages/tools/acedataFaceTransform"]
 	path = packages/tools/acedataFaceTransform
 	url = https://github.com/AceDataCloud/FaceTransformFastGPT.git
