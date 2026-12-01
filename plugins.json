@@ -38,6 +38,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataFishAudio-0.2.2-20261201071443827-published.json"
     },
     {
+      "pluginId": "acedataFlux",
+      "version": "0.2.3",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/FluxFastGPT",
+      "commit": "3fe9f84825336ee603c0c10b5d3a15cb717e3a7c",
+      "submodule": "packages/tools/acedataFlux",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "acedataGoogleSearch",
       "version": "0.1.2",
       "type": "tool",

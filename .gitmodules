@@ -10,6 +10,10 @@
 	path = packages/tools/acedataFishAudio
 	url = https://github.com/AceDataCloud/FishAudioFastGPT.git
 
+[submodule "packages/tools/acedataFlux"]
+	path = packages/tools/acedataFlux
+	url = https://github.com/AceDataCloud/FluxFastGPT.git
+
 [submodule "packages/tools/acedataGoogleSearch"]
 	path = packages/tools/acedataGoogleSearch
 	url = https://github.com/AceDataCloud/GoogleSearchFastGPT.git
