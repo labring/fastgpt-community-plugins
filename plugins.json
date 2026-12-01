@@ -117,8 +117,9 @@
       "commit": "8e3844cb52903ca4a49ca1a0ca03658d5f78b8f3",
       "submodule": "packages/tools/acedataLocalization",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataLocalization-0.1.0-20261201215247897-published.json"
     },
     {
       "pluginId": "acedataMidjourney",
