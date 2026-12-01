@@ -122,6 +122,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataMiniMax-0.2.3-20261201082610241-published.json"
     },
     {
+      "pluginId": "acedataNanoBanana",
+      "version": "0.2.4",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/NanoBananaFastGPT",
+      "commit": "4fa45e32c4ebc109cedf52f5efe4228aafda11cb",
+      "submodule": "packages/tools/acedataNanoBanana",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "acedataQwenImage",
       "version": "0.2.2",
       "type": "tool",
