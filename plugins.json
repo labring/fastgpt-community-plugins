@@ -86,6 +86,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataHappyHorse-0.2.4-20261201073046073-published.json"
     },
     {
+      "pluginId": "acedataMidjourney",
+      "version": "0.2.1",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/MidjourneyFastGPT",
+      "commit": "3c6c84960edf2aae021cc80f4939484bbe446e16",
+      "submodule": "packages/tools/acedataMidjourney",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "acedataQwenImage",
       "version": "0.2.2",
       "type": "tool",
