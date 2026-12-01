@@ -242,6 +242,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataWan-0.2.4-20261201083339746-published.json"
     },
     {
+      "pluginId": "acedataWebExtrator",
+      "version": "0.1.0",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/WebExtratorFastGPT",
+      "commit": "a43046b5f107af1f4b7671ace7aa2dc100f7f7a1",
+      "submodule": "packages/tools/acedataWebExtrator",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "activeCampaign",
       "version": "0.1.0",
       "type": "tool",
