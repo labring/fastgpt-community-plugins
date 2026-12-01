@@ -33,8 +33,9 @@
       "commit": "9443e468116546611c7c2687b887b5c5f402a8a4",
       "submodule": "packages/tools/acedataFishAudio",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataFishAudio-0.2.2-20261201071443827-published.json"
     },
     {
       "pluginId": "acedataGoogleSearch",
