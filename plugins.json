@@ -249,9 +249,9 @@
       "commit": "77333ab8228126b6ebae101eb366e4f8179c870e",
       "submodule": "packages/tools/deepSeekSearch",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-10-29/deepSeekSearch-0.1.0-20261029102707038-published.json"
+      "latestPublishEvent": "events/2026-12-01/deepSeekSearch-0.1.1-20261201024523289-published.json"
     },
     {
       "pluginId": "deepSeekTools",
