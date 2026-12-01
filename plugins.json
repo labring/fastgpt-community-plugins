@@ -21,8 +21,9 @@
       "commit": "a755bb63993576019ae39b80c37d531011a15316",
       "submodule": "packages/tools/acedataGoogleSearch",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataGoogleSearch-0.1.2-20261201063912433-published.json"
     },
     {
       "pluginId": "activeCampaign",
