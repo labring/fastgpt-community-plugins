@@ -261,8 +261,9 @@
       "commit": "3ce0e7d420b2edc0221249014f01cf1cd9e75324",
       "submodule": "packages/tools/deepSeekTools",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/deepSeekTools-1.0.0-20261201024057267-published.json"
     },
     {
       "pluginId": "discord",
