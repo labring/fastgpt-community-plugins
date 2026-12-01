@@ -93,8 +93,9 @@
       "commit": "5783eb7037fc3f79df2a4b63570e7f2d9aa187a1",
       "submodule": "packages/tools/acedataKling",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataKling-0.2.3-20261201083421376-published.json"
     },
     {
       "pluginId": "acedataMidjourney",
