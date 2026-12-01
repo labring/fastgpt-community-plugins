@@ -62,6 +62,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataGptImage-0.2.5-20261201070535363-published.json"
     },
     {
+      "pluginId": "acedataGrok",
+      "version": "0.2.2",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/GrokFastGPT",
+      "commit": "b5bcec41217ea70c3a13d8dfc7218958e43b4874",
+      "submodule": "packages/tools/acedataGrok",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "acedataHappyHorse",
       "version": "0.2.4",
       "type": "tool",

@@ -18,6 +18,10 @@
 	path = packages/tools/acedataGptImage
 	url = https://github.com/AceDataCloud/GPTImageFastGPT.git
 
+[submodule "packages/tools/acedataGrok"]
+	path = packages/tools/acedataGrok
+	url = https://github.com/AceDataCloud/GrokFastGPT.git
+
 [submodule "packages/tools/acedataHappyHorse"]
 	path = packages/tools/acedataHappyHorse
 	url = https://github.com/AceDataCloud/HappyHorseFastGPT.git
