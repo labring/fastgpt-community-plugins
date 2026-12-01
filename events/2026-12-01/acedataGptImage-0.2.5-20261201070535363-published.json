@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataGptImage",
+  "version": "0.2.5",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/GPTImageFastGPT",
+    "commit": "c8608c223fb18a4756138d5906485c4f8ffa2644",
+    "submodule": "packages/tools/acedataGptImage",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataGptImage.pkg",
+    "sha256": "1f5c51fca2e9aa67e47f8d0424d6337eec8fc7896683a9cdb3f9de9a1c56ba6d",
+    "sizeBytes": 749248
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-01T07:05:35.363Z"
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataSuno",
+  "version": "0.2.3",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/SunoFastGPT",
+    "commit": "4c5e97bd0efdb5d08c8b0ebd1201d19a26b53167",
+    "submodule": "packages/tools/acedataSuno",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataSuno.pkg",
+    "sha256": "d82195db6866472bcfaf94d2b9b02737ba2eacfff968359ebb33aeeed344f291",
+    "sizeBytes": 710923
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-01T06:58:50.556Z"
+}
