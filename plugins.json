@@ -86,6 +86,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataHappyHorse-0.2.4-20261201073046073-published.json"
     },
     {
+      "pluginId": "acedataKling",
+      "version": "0.2.3",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/KlingFastGPT",
+      "commit": "5783eb7037fc3f79df2a4b63570e7f2d9aa187a1",
+      "submodule": "packages/tools/acedataKling",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "acedataMidjourney",
       "version": "0.2.1",
       "type": "tool",
