@@ -183,13 +183,13 @@
     },
     {
       "pluginId": "acedataQwenImage",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/QwenImageFastGPT",
-      "commit": "a29b399ef7bae01238f38e559bb5e3155802c4aa",
+      "commit": "cd5b2f92ba92ec9ed9016aad14ee8f1990af89a4",
       "submodule": "packages/tools/acedataQwenImage",
       "path": ".",
-      "status": "active",
+      "status": "pending",
       "support": "community",
       "latestPublishEvent": "events/2026-12-01/acedataQwenImage-0.2.2-20261201075053777-published.json"
     },
