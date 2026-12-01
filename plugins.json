@@ -261,8 +261,9 @@
       "commit": "a43046b5f107af1f4b7671ace7aa2dc100f7f7a1",
       "submodule": "packages/tools/acedataWebExtrator",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-01/acedataWebExtrator-0.1.0-20261201221537936-published.json"
     },
     {
       "pluginId": "activeCampaign",

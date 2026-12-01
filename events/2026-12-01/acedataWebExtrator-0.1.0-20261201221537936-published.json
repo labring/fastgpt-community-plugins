@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataWebExtrator",
+  "version": "0.1.0",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/WebExtratorFastGPT",
+    "commit": "a43046b5f107af1f4b7671ace7aa2dc100f7f7a1",
+    "submodule": "packages/tools/acedataWebExtrator",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataWebExtrator.pkg",
+    "sha256": "37c56176268090cdbed1505e8aeb28e54290f62468c6855ee3a58e62cab1f339",
+    "sizeBytes": 87335
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-01T22:15:37.936Z"
+}
