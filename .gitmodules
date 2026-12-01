@@ -30,6 +30,10 @@
 	path = packages/tools/acedataMidjourney
 	url = https://github.com/AceDataCloud/MidjourneyFastGPT.git
 
+[submodule "packages/tools/acedataMiniMax"]
+	path = packages/tools/acedataMiniMax
+	url = https://github.com/AceDataCloud/MiniMaxFastGPT.git
+
 [submodule "packages/tools/acedataQwenImage"]
 	path = packages/tools/acedataQwenImage
 	url = https://github.com/AceDataCloud/QwenImageFastGPT.git

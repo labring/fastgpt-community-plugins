@@ -98,6 +98,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataMidjourney-0.2.1-20261201081826946-published.json"
     },
     {
+      "pluginId": "acedataMiniMax",
+      "version": "0.2.3",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/MiniMaxFastGPT",
+      "commit": "f26241e41d0fc82172dd30760074b649dfb69fc0",
+      "submodule": "packages/tools/acedataMiniMax",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "acedataQwenImage",
       "version": "0.2.2",
       "type": "tool",
