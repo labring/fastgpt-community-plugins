@@ -171,13 +171,13 @@
     },
     {
       "pluginId": "acedataNanoBanana",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/NanoBananaFastGPT",
-      "commit": "4fa45e32c4ebc109cedf52f5efe4228aafda11cb",
+      "commit": "9ebbe97413f0824504a6f472ceaf32c8840c61e3",
       "submodule": "packages/tools/acedataNanoBanana",
       "path": ".",
-      "status": "active",
+      "status": "pending",
       "support": "community",
       "latestPublishEvent": "events/2026-12-01/acedataNanoBanana-0.2.4-20261201083610305-published.json"
     },
