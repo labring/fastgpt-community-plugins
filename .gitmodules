@@ -54,6 +54,10 @@
 	path = packages/tools/acedataMidjourney
 	url = https://github.com/AceDataCloud/MidjourneyFastGPT.git
 
+[submodule "packages/tools/acedataMiMo"]
+	path = packages/tools/acedataMiMo
+	url = https://github.com/AceDataCloud/MiMoFastGPT.git
+
 [submodule "packages/tools/acedataMiniMax"]
 	path = packages/tools/acedataMiniMax
 	url = https://github.com/AceDataCloud/MiniMaxFastGPT.git
