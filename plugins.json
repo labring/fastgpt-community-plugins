@@ -327,13 +327,13 @@
     },
     {
       "pluginId": "acedataVeo",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/VeoFastGPT",
-      "commit": "0470a26315c4815a0e482412eaadbbbc773f62ba",
+      "commit": "f81dffa6d469046db741dccafcb8bee3f510c015",
       "submodule": "packages/tools/acedataVeo",
       "path": ".",
-      "status": "active",
+      "status": "pending",
       "support": "community",
       "latestPublishEvent": "events/2026-12-01/acedataVeo-0.2.4-20261201234132733-published.json"
     },
