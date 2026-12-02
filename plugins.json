@@ -129,8 +129,9 @@
       "commit": "becfe4efdb996eaea0ad61747dbce5150549988c",
       "submodule": "packages/tools/acedataKimi",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-02/acedataKimi-0.1.0-20261202001728505-published.json"
     },
     {
       "pluginId": "acedataKling",
