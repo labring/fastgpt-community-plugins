@@ -225,8 +225,9 @@
       "commit": "5906104e2d83deb967ebb828e309049d48a3f22e",
       "submodule": "packages/tools/acedataOpenAI",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-02/acedataOpenAI-0.1.0-20261202032612756-published.json"
     },
     {
       "pluginId": "acedataQwenImage",
