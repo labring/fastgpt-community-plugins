@@ -39,13 +39,13 @@
     },
     {
       "pluginId": "acedataFaceTransform",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/FaceTransformFastGPT",
-      "commit": "ebd2f511e72931e1e00c087742cdb0c788bc371b",
+      "commit": "4b073f701d62fae83d4707b740b9ba4a16b56197",
       "submodule": "packages/tools/acedataFaceTransform",
       "path": ".",
-      "status": "active",
+      "status": "pending",
       "support": "community",
       "latestPublishEvent": "events/2026-12-01/acedataFaceTransform-0.1.1-20261201064856565-published.json"
     },
