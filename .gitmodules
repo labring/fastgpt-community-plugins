@@ -1,3 +1,7 @@
+[submodule "packages/tools/acedataAceChat"]
+	path = packages/tools/acedataAceChat
+	url = https://github.com/AceDataCloud/AceChatFastGPT.git
+
 [submodule "packages/tools/acedataAceMusic"]
 	path = packages/tools/acedataAceMusic
 	url = https://github.com/AceDataCloud/ACEMusicFastGPT.git
