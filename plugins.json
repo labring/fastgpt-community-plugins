@@ -9,8 +9,9 @@
       "commit": "2a16f19b43f0a10aaf62ec6a7bb7e572272f0d2d",
       "submodule": "packages/tools/acedataAceChat",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-02/acedataAceChat-0.1.0-20261202131534930-published.json"
     },
     {
       "pluginId": "acedataAceMusic",
