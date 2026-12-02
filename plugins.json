@@ -167,7 +167,7 @@
       "path": ".",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-02/acedataKling-0.2.4-20261202000844897-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataKling-0.2.5-20261202095237518-published.json"
     },
     {
       "pluginId": "acedataLocalization",
