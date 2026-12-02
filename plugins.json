@@ -63,13 +63,13 @@
     },
     {
       "pluginId": "acedataFlux",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/FluxFastGPT",
-      "commit": "e69c44713c7ff06b30c4b4fc5d98365d86e6202c",
+      "commit": "ba8174e504ffea163cc6cb58f12756984c598ad6",
       "submodule": "packages/tools/acedataFlux",
       "path": ".",
-      "status": "active",
+      "status": "pending",
       "support": "community",
       "latestPublishEvent": "events/2026-12-02/acedataFlux-0.2.4-20261202000836456-published.json"
     },
