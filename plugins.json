@@ -15,13 +15,13 @@
     },
     {
       "pluginId": "acedataClaude",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/ClaudeFastGPT",
-      "commit": "ff1f898b461b5065c25e33f6311f2b8cf64a2534",
+      "commit": "79af0b45a4e649064ed4f381651afbc48bc4d7e5",
       "submodule": "packages/tools/acedataClaude",
       "path": ".",
-      "status": "active",
+      "status": "pending",
       "support": "community",
       "latestPublishEvent": "events/2026-12-02/acedataClaude-0.1.0-20261202034426017-published.json"
     },
