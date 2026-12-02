@@ -81,8 +81,9 @@
       "commit": "1fcb0178af6c64f4147fb9b1d26b536d302e9086",
       "submodule": "packages/tools/acedataGemini",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-02/acedataGemini-0.1.0-20261202041632343-published.json"
     },
     {
       "pluginId": "acedataGlm",
