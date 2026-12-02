@@ -122,6 +122,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataHappyHorse-0.2.5-20261201233942355-published.json"
     },
     {
+      "pluginId": "acedataKimi",
+      "version": "0.1.0",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/KimiFastGPT",
+      "commit": "becfe4efdb996eaea0ad61747dbce5150549988c",
+      "submodule": "packages/tools/acedataKimi",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "acedataKling",
       "version": "0.2.4",
       "type": "tool",
