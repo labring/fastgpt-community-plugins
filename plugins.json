@@ -39,13 +39,13 @@
     },
     {
       "pluginId": "acedataFishAudio",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/FishAudioFastGPT",
-      "commit": "9443e468116546611c7c2687b887b5c5f402a8a4",
+      "commit": "daf5899d3460de920dffd3c6eca2ea3df268d755",
       "submodule": "packages/tools/acedataFishAudio",
       "path": ".",
-      "status": "active",
+      "status": "pending",
       "support": "community",
       "latestPublishEvent": "events/2026-12-01/acedataFishAudio-0.2.2-20261201071443827-published.json"
     },
