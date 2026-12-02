@@ -74,6 +74,17 @@
       "latestPublishEvent": "events/2026-12-02/acedataFlux-0.2.4-20261202000836456-published.json"
     },
     {
+      "pluginId": "acedataGemini",
+      "version": "0.1.0",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/GeminiFastGPT",
+      "commit": "1fcb0178af6c64f4147fb9b1d26b536d302e9086",
+      "submodule": "packages/tools/acedataGemini",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "acedataGlm",
       "version": "0.1.0",
       "type": "tool",

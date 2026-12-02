@@ -22,6 +22,10 @@
 	path = packages/tools/acedataFlux
 	url = https://github.com/AceDataCloud/FluxFastGPT.git
 
+[submodule "packages/tools/acedataGemini"]
+	path = packages/tools/acedataGemini
+	url = https://github.com/AceDataCloud/GeminiFastGPT.git
+
 [submodule "packages/tools/acedataGlm"]
 	path = packages/tools/acedataGlm
 	url = https://github.com/AceDataCloud/GLMFastGPT.git
