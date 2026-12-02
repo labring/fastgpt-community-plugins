@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataGemini",
+  "version": "0.1.0",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/GeminiFastGPT",
+    "commit": "1fcb0178af6c64f4147fb9b1d26b536d302e9086",
+    "submodule": "packages/tools/acedataGemini",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataGemini.pkg",
+    "sha256": "f2f2e98153a2df03b85ea32e429ae937e6ad6036af9208a5cc73d706e5aab6a5",
+    "sizeBytes": 84618
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-02T04:16:32.343Z"
+}

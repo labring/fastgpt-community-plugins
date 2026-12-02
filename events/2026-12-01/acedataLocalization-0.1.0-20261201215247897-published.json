@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataLocalization",
+  "version": "0.1.0",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/LocalizationFastGPT",
+    "commit": "8e3844cb52903ca4a49ca1a0ca03658d5f78b8f3",
+    "submodule": "packages/tools/acedataLocalization",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataLocalization.pkg",
+    "sha256": "223e81f1c5bc765a5b60d16c52a78c23f6a8a6975fe19c8ad8c90b7ae48fbdca",
+    "sizeBytes": 89936
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-01T21:52:47.897Z"
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataFlux",
+  "version": "0.2.4",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/FluxFastGPT",
+    "commit": "e69c44713c7ff06b30c4b4fc5d98365d86e6202c",
+    "submodule": "packages/tools/acedataFlux",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataFlux.pkg",
+    "sha256": "eabe91b28ad83e2cedb1c0b454adb2d3adb54174fd99d92ed4b28e4133253078",
+    "sizeBytes": 503454
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-02T00:08:36.456Z"
+}
