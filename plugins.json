@@ -225,9 +225,9 @@
       "commit": "0d6f4d81c0bd299761e1d12303db94f7f132f990",
       "submodule": "packages/tools/acedataMiniMax",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-02/acedataMiniMax-0.2.4-20261202001319644-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataMiniMax-0.2.5-20261202085919827-published.json"
     },
     {
       "pluginId": "acedataNanoBanana",

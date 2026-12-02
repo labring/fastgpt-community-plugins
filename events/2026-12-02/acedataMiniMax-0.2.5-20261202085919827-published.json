@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataMiniMax",
+  "version": "0.2.5",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/MiniMaxFastGPT",
+    "commit": "0d6f4d81c0bd299761e1d12303db94f7f132f990",
+    "submodule": "packages/tools/acedataMiniMax",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataMiniMax.pkg",
+    "sha256": "618e78daae9157482f9a7aba7dc59b34f29beeabf7c45351b617a61c342fa196",
+    "sizeBytes": 506533
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-02T08:59:19.827Z"
+}
