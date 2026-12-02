@@ -45,9 +45,9 @@
       "commit": "4b073f701d62fae83d4707b740b9ba4a16b56197",
       "submodule": "packages/tools/acedataFaceTransform",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-01/acedataFaceTransform-0.1.1-20261201064856565-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataFaceTransform-0.1.2-20261202045428721-published.json"
     },
     {
       "pluginId": "acedataFishAudio",
