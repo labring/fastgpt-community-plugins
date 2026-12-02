@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataGlm",
+  "version": "0.1.0",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/GLMFastGPT",
+    "commit": "2685d8fbd82a2da69fef18e65ac53363772c65da",
+    "submodule": "packages/tools/acedataGlm",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataGlm.pkg",
+    "sha256": "a3aece324232d6740a10098c52c43291e48a948e90e46938a656685557b6858a",
+    "sizeBytes": 58071
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-01T22:50:45.393Z"
+}

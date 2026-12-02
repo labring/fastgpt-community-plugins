@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataDeepSeek",
+  "version": "0.1.0",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/DeepSeekFastGPT",
+    "commit": "097fb5b9ee77be9e6f84e530e418f4e5059caf5e",
+    "submodule": "packages/tools/acedataDeepSeek",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataDeepSeek.pkg",
+    "sha256": "31c738c4e6aeb2a802506ce287c8a75edbf40f8257864eb725c2a820a568e7c5",
+    "sizeBytes": 55124
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-01T22:55:16.358Z"
+}

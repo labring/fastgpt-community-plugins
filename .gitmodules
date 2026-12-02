@@ -1,3 +1,127 @@
+[submodule "packages/tools/acedataAceChat"]
+	path = packages/tools/acedataAceChat
+	url = https://github.com/AceDataCloud/AceChatFastGPT.git
+
+[submodule "packages/tools/acedataAceMusic"]
+	path = packages/tools/acedataAceMusic
+	url = https://github.com/AceDataCloud/ACEMusicFastGPT.git
+
+[submodule "packages/tools/acedataClaude"]
+	path = packages/tools/acedataClaude
+	url = https://github.com/AceDataCloud/ClaudeFastGPT.git
+
+[submodule "packages/tools/acedataDeepSeek"]
+	path = packages/tools/acedataDeepSeek
+	url = https://github.com/AceDataCloud/DeepSeekFastGPT.git
+
+[submodule "packages/tools/acedataFaceTransform"]
+	path = packages/tools/acedataFaceTransform
+	url = https://github.com/AceDataCloud/FaceTransformFastGPT.git
+
+[submodule "packages/tools/acedataFishAudio"]
+	path = packages/tools/acedataFishAudio
+	url = https://github.com/AceDataCloud/FishAudioFastGPT.git
+
+[submodule "packages/tools/acedataFlux"]
+	path = packages/tools/acedataFlux
+	url = https://github.com/AceDataCloud/FluxFastGPT.git
+
+[submodule "packages/tools/acedataGemini"]
+	path = packages/tools/acedataGemini
+	url = https://github.com/AceDataCloud/GeminiFastGPT.git
+
+[submodule "packages/tools/acedataGlm"]
+	path = packages/tools/acedataGlm
+	url = https://github.com/AceDataCloud/GLMFastGPT.git
+
+[submodule "packages/tools/acedataGoogleSearch"]
+	path = packages/tools/acedataGoogleSearch
+	url = https://github.com/AceDataCloud/GoogleSearchFastGPT.git
+
+[submodule "packages/tools/acedataGptImage"]
+	path = packages/tools/acedataGptImage
+	url = https://github.com/AceDataCloud/GPTImageFastGPT.git
+
+[submodule "packages/tools/acedataGrok"]
+	path = packages/tools/acedataGrok
+	url = https://github.com/AceDataCloud/GrokFastGPT.git
+
+[submodule "packages/tools/acedataHappyHorse"]
+	path = packages/tools/acedataHappyHorse
+	url = https://github.com/AceDataCloud/HappyHorseFastGPT.git
+
+[submodule "packages/tools/acedataKimi"]
+	path = packages/tools/acedataKimi
+	url = https://github.com/AceDataCloud/KimiFastGPT.git
+
+[submodule "packages/tools/acedataKling"]
+	path = packages/tools/acedataKling
+	url = https://github.com/AceDataCloud/KlingFastGPT.git
+
+[submodule "packages/tools/acedataLocalization"]
+	path = packages/tools/acedataLocalization
+	url = https://github.com/AceDataCloud/LocalizationFastGPT.git
+
+[submodule "packages/tools/acedataMaestro"]
+	path = packages/tools/acedataMaestro
+	url = https://github.com/AceDataCloud/MaestroFastGPT.git
+
+[submodule "packages/tools/acedataMidjourney"]
+	path = packages/tools/acedataMidjourney
+	url = https://github.com/AceDataCloud/MidjourneyFastGPT.git
+
+[submodule "packages/tools/acedataMiMo"]
+	path = packages/tools/acedataMiMo
+	url = https://github.com/AceDataCloud/MiMoFastGPT.git
+
+[submodule "packages/tools/acedataMiniMax"]
+	path = packages/tools/acedataMiniMax
+	url = https://github.com/AceDataCloud/MiniMaxFastGPT.git
+
+[submodule "packages/tools/acedataNanoBanana"]
+	path = packages/tools/acedataNanoBanana
+	url = https://github.com/AceDataCloud/NanoBananaFastGPT.git
+
+[submodule "packages/tools/acedataOpenAI"]
+	path = packages/tools/acedataOpenAI
+	url = https://github.com/AceDataCloud/OpenAIFastGPT.git
+
+[submodule "packages/tools/acedataQwenImage"]
+	path = packages/tools/acedataQwenImage
+	url = https://github.com/AceDataCloud/QwenImageFastGPT.git
+
+[submodule "packages/tools/acedataSeedance"]
+	path = packages/tools/acedataSeedance
+	url = https://github.com/AceDataCloud/SeedanceFastGPT.git
+
+[submodule "packages/tools/acedataSeedream"]
+	path = packages/tools/acedataSeedream
+	url = https://github.com/AceDataCloud/SeedreamFastGPT.git
+
+[submodule "packages/tools/acedataShortUrl"]
+	path = packages/tools/acedataShortUrl
+	url = https://github.com/AceDataCloud/ShortURLFastGPT.git
+
+[submodule "packages/tools/acedataSuno"]
+	path = packages/tools/acedataSuno
+	url = https://github.com/AceDataCloud/SunoFastGPT.git
+
+[submodule "packages/tools/acedataTripo"]
+	path = packages/tools/acedataTripo
+	url = https://github.com/AceDataCloud/TripoFastGPT.git
+
+[submodule "packages/tools/acedataVeo"]
+	path = packages/tools/acedataVeo
+	url = https://github.com/AceDataCloud/VeoFastGPT.git
+
+[submodule "packages/tools/acedataWan"]
+	path = packages/tools/acedataWan
+	url = https://github.com/AceDataCloud/WanFastGPT.git
+
+[submodule "packages/tools/acedataWebExtrator"]
+	path = packages/tools/acedataWebExtrator
+	url = https://github.com/AceDataCloud/WebExtratorFastGPT.git
+
 [submodule "packages/tools/activeCampaign"]
 	path = packages/tools/activeCampaign
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-activeCampaign.git
@@ -82,6 +206,10 @@
 [submodule "packages/tools/deepSeekSearch"]
 	path = packages/tools/deepSeekSearch
 	url = https://github.com/c121914yu/fastgpt-plugin-deepseek-search.git
+
+[submodule "packages/tools/deepSeekTools"]
+	path = packages/tools/deepSeekTools
+	url = https://github.com/c121914yu/fastgpt-plugin-deepseek-tools.git
 
 [submodule "packages/tools/desearchFastgptIntegration"]
 	path = packages/tools/desearchFastgptIntegration

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataKling",
+  "version": "0.2.4",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/KlingFastGPT",
+    "commit": "f4824eb97b9b346dcf4d65d6cc1b0e6bf407213b",
+    "submodule": "packages/tools/acedataKling",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataKling.pkg",
+    "sha256": "7c79948f254e6bdd29b487bf80c4c91e5b4644e85e7a2bafac4731fdfbbed461",
+    "sizeBytes": 501963
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-02T00:08:44.897Z"
+}

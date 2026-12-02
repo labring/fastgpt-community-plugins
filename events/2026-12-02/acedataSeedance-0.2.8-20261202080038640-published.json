@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataSeedance",
+  "version": "0.2.8",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/SeedanceFastGPT",
+    "commit": "017f0ad47bf50228f3ca8e3fde673b86f4267242",
+    "submodule": "packages/tools/acedataSeedance",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataSeedance.pkg",
+    "sha256": "3103245a887308287590b34011a366804bfe3e07ab253a6b197951db8f331750",
+    "sizeBytes": 541136
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-02T08:00:38.640Z"
+}
