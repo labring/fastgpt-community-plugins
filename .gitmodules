@@ -70,6 +70,10 @@
 	path = packages/tools/acedataNanoBanana
 	url = https://github.com/AceDataCloud/NanoBananaFastGPT.git
 
+[submodule "packages/tools/acedataOpenAI"]
+	path = packages/tools/acedataOpenAI
+	url = https://github.com/AceDataCloud/OpenAIFastGPT.git
+
 [submodule "packages/tools/acedataQwenImage"]
 	path = packages/tools/acedataQwenImage
 	url = https://github.com/AceDataCloud/QwenImageFastGPT.git

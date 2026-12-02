@@ -218,6 +218,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataNanoBanana-0.2.5-20261201233353601-published.json"
     },
     {
+      "pluginId": "acedataOpenAI",
+      "version": "0.1.0",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/OpenAIFastGPT",
+      "commit": "5906104e2d83deb967ebb828e309049d48a3f22e",
+      "submodule": "packages/tools/acedataOpenAI",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "acedataQwenImage",
       "version": "0.2.3",
       "type": "tool",
