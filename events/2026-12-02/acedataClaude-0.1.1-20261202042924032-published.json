@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataClaude",
+  "version": "0.1.1",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/ClaudeFastGPT",
+    "commit": "79af0b45a4e649064ed4f381651afbc48bc4d7e5",
+    "submodule": "packages/tools/acedataClaude",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataClaude.pkg",
+    "sha256": "d4d5a3b0889f837c88cccd036866b670d37b9b12a1a2ab16edc2df0ec98cc178",
+    "sizeBytes": 89037
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-02T04:29:24.032Z"
+}
