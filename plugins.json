@@ -165,8 +165,9 @@
       "commit": "e22eff42d4913efcced45bdfb7c4046e680a400c",
       "submodule": "packages/tools/acedataMaestro",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-02/acedataMaestro-0.1.0-20261202005741585-published.json"
     },
     {
       "pluginId": "acedataMidjourney",
