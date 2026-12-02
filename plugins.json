@@ -45,9 +45,9 @@
       "commit": "daf5899d3460de920dffd3c6eca2ea3df268d755",
       "submodule": "packages/tools/acedataFishAudio",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-01/acedataFishAudio-0.2.2-20261201071443827-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataFishAudio-0.2.3-20261202000832263-published.json"
     },
     {
       "pluginId": "acedataFlux",
@@ -57,9 +57,9 @@
       "commit": "e69c44713c7ff06b30c4b4fc5d98365d86e6202c",
       "submodule": "packages/tools/acedataFlux",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-01/acedataFlux-0.2.3-20261201092314679-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataFlux-0.2.4-20261202000836456-published.json"
     },
     {
       "pluginId": "acedataGlm",
@@ -105,9 +105,9 @@
       "commit": "6df09967a038ea4f8e4cc124939bce1abf425113",
       "submodule": "packages/tools/acedataGrok",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-01/acedataGrok-0.2.2-20261201080937560-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataGrok-0.2.4-20261202000840698-published.json"
     },
     {
       "pluginId": "acedataHappyHorse",
@@ -129,9 +129,9 @@
       "commit": "f4824eb97b9b346dcf4d65d6cc1b0e6bf407213b",
       "submodule": "packages/tools/acedataKling",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-01/acedataKling-0.2.3-20261201083421376-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataKling-0.2.4-20261202000844897-published.json"
     },
     {
       "pluginId": "acedataLocalization",
@@ -189,9 +189,9 @@
       "commit": "cd5b2f92ba92ec9ed9016aad14ee8f1990af89a4",
       "submodule": "packages/tools/acedataQwenImage",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-01/acedataQwenImage-0.2.2-20261201075053777-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataQwenImage-0.2.3-20261202000849107-published.json"
     },
     {
       "pluginId": "acedataSeedance",
@@ -201,9 +201,9 @@
       "commit": "3d73ee9d3325afa9993d67ec2749f6fbcaa1dcc0",
       "submodule": "packages/tools/acedataSeedance",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-01/acedataSeedance-0.2.5-20261201074035862-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataSeedance-0.2.7-20261202000853403-published.json"
     },
     {
       "pluginId": "acedataSeedream",
@@ -273,9 +273,9 @@
       "commit": "e8426e102c17cc68234f0a823f3124faa0d4003a",
       "submodule": "packages/tools/acedataWan",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-01/acedataWan-0.2.4-20261201083339746-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataWan-0.2.6-20261202000858179-published.json"
     },
     {
       "pluginId": "acedataWebExtrator",
