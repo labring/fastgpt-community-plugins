@@ -141,9 +141,9 @@
       "commit": "7aa468e0005fdc2b68ee708eb589d488b5a01f2a",
       "submodule": "packages/tools/acedataHappyHorse",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-01/acedataHappyHorse-0.2.5-20261201233942355-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataHappyHorse-0.2.7-20261202080137200-published.json"
     },
     {
       "pluginId": "acedataKimi",
