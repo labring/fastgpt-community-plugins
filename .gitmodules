@@ -38,6 +38,10 @@
 	path = packages/tools/acedataHappyHorse
 	url = https://github.com/AceDataCloud/HappyHorseFastGPT.git
 
+[submodule "packages/tools/acedataKimi"]
+	path = packages/tools/acedataKimi
+	url = https://github.com/AceDataCloud/KimiFastGPT.git
+
 [submodule "packages/tools/acedataKling"]
 	path = packages/tools/acedataKling
 	url = https://github.com/AceDataCloud/KlingFastGPT.git
