@@ -99,13 +99,13 @@
     },
     {
       "pluginId": "acedataGoogleSearch",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/GoogleSearchFastGPT",
-      "commit": "a755bb63993576019ae39b80c37d531011a15316",
+      "commit": "9050a881cc5047b4dc73028a2307e45fe3b1180f",
       "submodule": "packages/tools/acedataGoogleSearch",
       "path": ".",
-      "status": "active",
+      "status": "pending",
       "support": "community",
       "latestPublishEvent": "events/2026-12-01/acedataGoogleSearch-0.1.2-20261201063912433-published.json"
     },
