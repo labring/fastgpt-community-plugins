@@ -333,9 +333,9 @@
       "commit": "f81dffa6d469046db741dccafcb8bee3f510c015",
       "submodule": "packages/tools/acedataVeo",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-01/acedataVeo-0.2.4-20261201234132733-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataVeo-0.2.5-20261202082355255-published.json"
     },
     {
       "pluginId": "acedataWan",
