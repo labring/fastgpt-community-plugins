@@ -303,13 +303,13 @@
     },
     {
       "pluginId": "acedataSuno",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/SunoFastGPT",
-      "commit": "4d84ded15256b7bd98974b0aa3ab3b973ce32a85",
+      "commit": "b18d1dc7f60a2a8bcceb652e8e59e6173c11fe9d",
       "submodule": "packages/tools/acedataSuno",
       "path": ".",
-      "status": "active",
+      "status": "pending",
       "support": "community",
       "latestPublishEvent": "events/2026-12-01/acedataSuno-0.2.4-20261201233753312-published.json"
     },
