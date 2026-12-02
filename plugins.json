@@ -14,6 +14,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataAceMusic-0.2.1-20261201030241758-published.json"
     },
     {
+      "pluginId": "acedataClaude",
+      "version": "0.1.0",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/ClaudeFastGPT",
+      "commit": "ff1f898b461b5065c25e33f6311f2b8cf64a2534",
+      "submodule": "packages/tools/acedataClaude",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "acedataDeepSeek",
       "version": "0.1.0",
       "type": "tool",
