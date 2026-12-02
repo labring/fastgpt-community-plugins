@@ -177,8 +177,9 @@
       "commit": "d5facc3e9aa5a0f63bdbdd5ab0c90ad391d64004",
       "submodule": "packages/tools/acedataMiMo",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-02/acedataMiMo-0.1.0-20261202004214449-published.json"
     },
     {
       "pluginId": "acedataMiniMax",
