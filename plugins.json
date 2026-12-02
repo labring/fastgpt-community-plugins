@@ -105,9 +105,9 @@
       "commit": "9050a881cc5047b4dc73028a2307e45fe3b1180f",
       "submodule": "packages/tools/acedataGoogleSearch",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-01/acedataGoogleSearch-0.1.2-20261201063912433-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataGoogleSearch-0.1.3-20261202070426141-published.json"
     },
     {
       "pluginId": "acedataGptImage",
