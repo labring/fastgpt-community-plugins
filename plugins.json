@@ -57,9 +57,9 @@
       "commit": "2491d71075d4678b7404cf4e580f42e9930a7088",
       "submodule": "packages/tools/acedataFishAudio",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-02/acedataFishAudio-0.2.3-20261202000832263-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataFishAudio-0.2.4-20261202065649504-published.json"
     },
     {
       "pluginId": "acedataFlux",
