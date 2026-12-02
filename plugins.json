@@ -158,6 +158,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataLocalization-0.1.0-20261201215247897-published.json"
     },
     {
+      "pluginId": "acedataMaestro",
+      "version": "0.1.0",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/MaestroFastGPT",
+      "commit": "e22eff42d4913efcced45bdfb7c4046e680a400c",
+      "submodule": "packages/tools/acedataMaestro",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "acedataMidjourney",
       "version": "0.2.1",
       "type": "tool",

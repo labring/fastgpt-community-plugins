@@ -50,6 +50,10 @@
 	path = packages/tools/acedataLocalization
 	url = https://github.com/AceDataCloud/LocalizationFastGPT.git
 
+[submodule "packages/tools/acedataMaestro"]
+	path = packages/tools/acedataMaestro
+	url = https://github.com/AceDataCloud/MaestroFastGPT.git
+
 [submodule "packages/tools/acedataMidjourney"]
 	path = packages/tools/acedataMidjourney
 	url = https://github.com/AceDataCloud/MidjourneyFastGPT.git
