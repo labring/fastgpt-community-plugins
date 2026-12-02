@@ -255,15 +255,15 @@
     },
     {
       "pluginId": "acedataOpenAI",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/OpenAIFastGPT",
-      "commit": "fe94d9e8f6a3883ca79bbe72dcc1d38b003a718a",
+      "commit": "ee8bed6e2325e57d0c0e056af1a20df8f1319bd5",
       "submodule": "packages/tools/acedataOpenAI",
       "path": ".",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-02/acedataOpenAI-0.1.1-20261202042514790-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataOpenAI-0.1.2-20261202211606779-published.json"
     },
     {
       "pluginId": "acedataQwenImage",
