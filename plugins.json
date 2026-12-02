@@ -170,6 +170,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataMidjourney-0.2.1-20261201081826946-published.json"
     },
     {
+      "pluginId": "acedataMiMo",
+      "version": "0.1.0",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/MiMoFastGPT",
+      "commit": "d5facc3e9aa5a0f63bdbdd5ab0c90ad391d64004",
+      "submodule": "packages/tools/acedataMiMo",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "acedataMiniMax",
       "version": "0.2.4",
       "type": "tool",
