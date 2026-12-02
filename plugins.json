@@ -237,9 +237,9 @@
       "commit": "c30242c8ea2b320ba588a3719f705dbcddb559cf",
       "submodule": "packages/tools/acedataNanoBanana",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-01/acedataNanoBanana-0.2.5-20261201233353601-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataNanoBanana-0.2.6-20261202075357334-published.json"
     },
     {
       "pluginId": "acedataOpenAI",
