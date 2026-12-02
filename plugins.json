@@ -345,9 +345,9 @@
       "commit": "23d8a1d2250188bcc9db71d543a7e3e33a363653",
       "submodule": "packages/tools/acedataWan",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-02/acedataWan-0.2.6-20261202000858179-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataWan-0.2.7-20261202081936932-published.json"
     },
     {
       "pluginId": "acedataWebExtrator",

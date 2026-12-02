@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataWan",
+  "version": "0.2.7",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/WanFastGPT",
+    "commit": "23d8a1d2250188bcc9db71d543a7e3e33a363653",
+    "submodule": "packages/tools/acedataWan",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataWan.pkg",
+    "sha256": "39e84d1d5489243fb6e25cb5e45b282c4e0990fb7afd33bc68a0cf35cd6f0410",
+    "sizeBytes": 499745
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-02T08:19:36.932Z"
+}
