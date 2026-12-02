@@ -123,10 +123,10 @@
     },
     {
       "pluginId": "acedataGrok",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/GrokFastGPT",
-      "commit": "6df09967a038ea4f8e4cc124939bce1abf425113",
+      "commit": "9ad12df441e77e85bd27eaae094cdd43f299a746",
       "submodule": "packages/tools/acedataGrok",
       "path": ".",
       "status": "active",
