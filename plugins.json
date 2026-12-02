@@ -159,13 +159,13 @@
     },
     {
       "pluginId": "acedataMiniMax",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/MiniMaxFastGPT",
-      "commit": "f26241e41d0fc82172dd30760074b649dfb69fc0",
+      "commit": "09f0b9943c9fd17389b41f261714cac1a76c1de8",
       "submodule": "packages/tools/acedataMiniMax",
       "path": ".",
-      "status": "active",
+      "status": "pending",
       "support": "community",
       "latestPublishEvent": "events/2026-12-01/acedataMiniMax-0.2.3-20261201082610241-published.json"
     },
