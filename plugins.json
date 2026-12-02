@@ -131,7 +131,7 @@
       "path": ".",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-02/acedataGrok-0.2.4-20261202000840698-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataGrok-0.2.5-20261202093906081-published.json"
     },
     {
       "pluginId": "acedataHappyHorse",
