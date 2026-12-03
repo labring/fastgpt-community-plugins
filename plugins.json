@@ -10,7 +10,8 @@
       "submodule": "packages/tools/acedataAceChat",
       "path": ".",
       "status": "active",
-      "support": "community"
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-03/acedataAceChat-0.1.1-20261203003609556-published.json"
     },
     {
       "pluginId": "acedataAceMusic",
