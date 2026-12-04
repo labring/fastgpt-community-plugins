@@ -211,6 +211,10 @@
 	path = packages/tools/deepSeekTools
 	url = https://github.com/c121914yu/fastgpt-plugin-deepseek-tools.git
 
+[submodule "packages/tools/desearchFastgptIntegration"]
+	path = packages/tools/desearchFastgptIntegration
+	url = https://github.com/Desearch-ai/desearch-fastgpt-plugin.git
+
 [submodule "packages/tools/discord"]
 	path = packages/tools/discord
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-discord.git
