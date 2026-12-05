@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataAceMusic",
+  "version": "0.2.2",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/ACEMusicFastGPT.git",
+    "commit": "14e2766a9acbd34ab19d8e1ffc403b5b722ab5aa",
+    "submodule": "packages/tools/acedataAceMusic",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataAceMusic.pkg",
+    "sha256": "28f1a28bc8ff31cf2134929634954a58996ade73c90de2b2182bd140c3892495",
+    "sizeBytes": 121079
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-05T18:51:57.682Z"
+}

@@ -21,9 +21,9 @@
       "commit": "14e2766a9acbd34ab19d8e1ffc403b5b722ab5aa",
       "submodule": "packages/tools/acedataAceMusic",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-01/acedataAceMusic-0.2.1-20261201030241758-published.json"
+      "latestPublishEvent": "events/2026-12-05/acedataAceMusic-0.2.2-20261205185157682-published.json"
     },
     {
       "pluginId": "acedataClaude",
