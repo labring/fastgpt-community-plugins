@@ -279,10 +279,10 @@
     },
     {
       "pluginId": "acedataSeedream",
-      "version": "0.2.5",
+      "version": "0.2.6",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/SeedreamFastGPT",
-      "commit": "bbf1eac9b9c92d1fb1b933145f030bc70c321466",
+      "commit": "5ff0ebb6232242ca46a29c979252fa84ea325a42",
       "submodule": "packages/tools/acedataSeedream",
       "path": ".",
       "status": "pending",
