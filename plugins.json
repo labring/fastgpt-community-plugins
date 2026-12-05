@@ -279,13 +279,13 @@
     },
     {
       "pluginId": "acedataSeedance",
-      "version": "0.2.8",
+      "version": "0.2.9",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/SeedanceFastGPT",
-      "commit": "017f0ad47bf50228f3ca8e3fde673b86f4267242",
+      "commit": "bc93fe8adafd802fccc7e6afb9fca9cc9352227a",
       "submodule": "packages/tools/acedataSeedance",
       "path": ".",
-      "status": "active",
+      "status": "pending",
       "support": "community",
       "latestPublishEvent": "events/2026-12-02/acedataSeedance-0.2.8-20261202080038640-published.json"
     },
