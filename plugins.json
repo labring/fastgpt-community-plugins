@@ -171,13 +171,13 @@
     },
     {
       "pluginId": "acedataKling",
-      "version": "0.2.6",
+      "version": "0.2.7",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/KlingFastGPT",
-      "commit": "a311312bf9871ec4d08a434b65465f0e72662571",
+      "commit": "9c183db15ffd06924162852bbddd996e6fa63225",
       "submodule": "packages/tools/acedataKling",
       "path": ".",
-      "status": "active",
+      "status": "pending",
       "support": "community",
       "latestPublishEvent": "events/2026-12-05/acedataKling-0.2.6-20261205194433535-published.json"
     },
