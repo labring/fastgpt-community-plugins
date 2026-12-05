@@ -177,9 +177,9 @@
       "commit": "a311312bf9871ec4d08a434b65465f0e72662571",
       "submodule": "packages/tools/acedataKling",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-02/acedataKling-0.2.5-20261202095237518-published.json"
+      "latestPublishEvent": "events/2026-12-05/acedataKling-0.2.6-20261205194433535-published.json"
     },
     {
       "pluginId": "acedataLocalization",
