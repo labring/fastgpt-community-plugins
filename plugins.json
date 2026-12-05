@@ -351,13 +351,13 @@
     },
     {
       "pluginId": "acedataWan",
-      "version": "0.2.7",
+      "version": "0.2.8",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/WanFastGPT",
-      "commit": "23d8a1d2250188bcc9db71d543a7e3e33a363653",
+      "commit": "d6c822af218ac68ddc71915c691ca4652313d18c",
       "submodule": "packages/tools/acedataWan",
       "path": ".",
-      "status": "active",
+      "status": "pending",
       "support": "community",
       "latestPublishEvent": "events/2026-12-02/acedataWan-0.2.7-20261202081936932-published.json"
     },
