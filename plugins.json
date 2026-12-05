@@ -15,13 +15,13 @@
     },
     {
       "pluginId": "acedataAceMusic",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/ACEMusicFastGPT.git",
-      "commit": "34b6404a49f2ee2d6a52597e8af91997fada6e2e",
+      "commit": "14e2766a9acbd34ab19d8e1ffc403b5b722ab5aa",
       "submodule": "packages/tools/acedataAceMusic",
       "path": ".",
-      "status": "active",
+      "status": "pending",
       "support": "community",
       "latestPublishEvent": "events/2026-12-01/acedataAceMusic-0.2.1-20261201030241758-published.json"
     },
