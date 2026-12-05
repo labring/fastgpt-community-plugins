@@ -129,9 +129,9 @@
       "commit": "0ecf1af3638b624fdc09ad2c3a1d09dc00621f45",
       "submodule": "packages/tools/acedataGptImage",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-01/acedataGptImage-0.2.5-20261201070535363-published.json"
+      "latestPublishEvent": "events/2026-12-05/acedataGptImage-0.2.8-20261205172136479-published.json"
     },
     {
       "pluginId": "acedataGrok",
