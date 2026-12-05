@@ -123,13 +123,13 @@
     },
     {
       "pluginId": "acedataGptImage",
-      "version": "0.2.5",
+      "version": "0.2.8",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/GPTImageFastGPT",
-      "commit": "c8608c223fb18a4756138d5906485c4f8ffa2644",
+      "commit": "0ecf1af3638b624fdc09ad2c3a1d09dc00621f45",
       "submodule": "packages/tools/acedataGptImage",
       "path": ".",
-      "status": "active",
+      "status": "pending",
       "support": "community",
       "latestPublishEvent": "events/2026-12-01/acedataGptImage-0.2.5-20261201070535363-published.json"
     },
