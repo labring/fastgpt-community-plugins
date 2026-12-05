@@ -291,13 +291,13 @@
     },
     {
       "pluginId": "acedataSeedream",
-      "version": "0.2.4",
+      "version": "0.2.6",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/SeedreamFastGPT",
-      "commit": "8913aae545e6c19211bf3d7612f466c8ce3013e9",
+      "commit": "5ff0ebb6232242ca46a29c979252fa84ea325a42",
       "submodule": "packages/tools/acedataSeedream",
       "path": ".",
-      "status": "active",
+      "status": "pending",
       "support": "community",
       "latestPublishEvent": "events/2026-12-01/acedataSeedream-0.2.4-20261201235805904-published.json"
     },
