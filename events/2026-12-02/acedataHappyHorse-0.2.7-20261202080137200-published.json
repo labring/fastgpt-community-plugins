@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataHappyHorse",
+  "version": "0.2.7",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/HappyHorseFastGPT",
+    "commit": "7aa468e0005fdc2b68ee708eb589d488b5a01f2a",
+    "submodule": "packages/tools/acedataHappyHorse",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataHappyHorse.pkg",
+    "sha256": "dd11b42d9ad00b681d90314dcefdd6d6491a4e09985479ac107f92a89981cdd0",
+    "sizeBytes": 608844
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-02T08:01:37.200Z"
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataVeo",
+  "version": "0.2.5",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/VeoFastGPT",
+    "commit": "f81dffa6d469046db741dccafcb8bee3f510c015",
+    "submodule": "packages/tools/acedataVeo",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataVeo.pkg",
+    "sha256": "b97cb8d53bc0b92740a543bb59207433c968d30aec3b77d8679ac021de77f736",
+    "sizeBytes": 497648
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-02T08:23:55.255Z"
+}

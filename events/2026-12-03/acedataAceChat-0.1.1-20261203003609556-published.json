@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataAceChat",
+  "version": "0.1.1",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/AceChatFastGPT",
+    "commit": "3288f39259cbd16a329ea260f8bf8af8796d586c",
+    "submodule": "packages/tools/acedataAceChat",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataAceChat.pkg",
+    "sha256": "c64cf450e68329a58bb06e03ed44950ea638436cd8f717e858d661a3c28cff3f",
+    "sizeBytes": 50051
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-03T00:36:09.556Z"
+}

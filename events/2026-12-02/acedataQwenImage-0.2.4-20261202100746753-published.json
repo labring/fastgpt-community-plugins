@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataQwenImage",
+  "version": "0.2.4",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/QwenImageFastGPT",
+    "commit": "2957be302cc699dfd4198b0c57432936a66bc83a",
+    "submodule": "packages/tools/acedataQwenImage",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataQwenImage.pkg",
+    "sha256": "381d4d33156cf4ea5995b60c14a80e73ab5ad8cec6f22ebf82dea447ece98fce",
+    "sizeBytes": 534138
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-02T10:07:46.753Z"
+}

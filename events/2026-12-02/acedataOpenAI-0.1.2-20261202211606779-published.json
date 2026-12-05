@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataOpenAI",
+  "version": "0.1.2",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/OpenAIFastGPT",
+    "commit": "ee8bed6e2325e57d0c0e056af1a20df8f1319bd5",
+    "submodule": "packages/tools/acedataOpenAI",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataOpenAI.pkg",
+    "sha256": "eb2db91209058ea75d6f105e5771d3863afdd89d4040b72a5e634ccb930d4db1",
+    "sizeBytes": 64698
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-02T21:16:06.779Z"
+}

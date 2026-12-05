@@ -2,6 +2,18 @@
   "version": 1,
   "plugins": [
     {
+      "pluginId": "acedataAceChat",
+      "version": "0.1.1",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/AceChatFastGPT",
+      "commit": "3288f39259cbd16a329ea260f8bf8af8796d586c",
+      "submodule": "packages/tools/acedataAceChat",
+      "path": ".",
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-03/acedataAceChat-0.1.1-20261203003609556-published.json"
+    },
+    {
       "pluginId": "acedataAceMusic",
       "version": "0.2.1",
       "type": "tool",
@@ -63,15 +75,15 @@
     },
     {
       "pluginId": "acedataFlux",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/FluxFastGPT",
-      "commit": "e69c44713c7ff06b30c4b4fc5d98365d86e6202c",
+      "commit": "ba8174e504ffea163cc6cb58f12756984c598ad6",
       "submodule": "packages/tools/acedataFlux",
       "path": ".",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-02/acedataFlux-0.2.4-20261202000836456-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataFlux-0.2.5-20261202072531252-published.json"
     },
     {
       "pluginId": "acedataGemini",
@@ -123,27 +135,27 @@
     },
     {
       "pluginId": "acedataGrok",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/GrokFastGPT",
-      "commit": "6df09967a038ea4f8e4cc124939bce1abf425113",
+      "commit": "9ad12df441e77e85bd27eaae094cdd43f299a746",
       "submodule": "packages/tools/acedataGrok",
       "path": ".",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-02/acedataGrok-0.2.4-20261202000840698-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataGrok-0.2.5-20261202093906081-published.json"
     },
     {
       "pluginId": "acedataHappyHorse",
-      "version": "0.2.5",
+      "version": "0.2.7",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/HappyHorseFastGPT",
-      "commit": "077fd6dd6e6ca1aab93e1b21e58c9a857d067cdb",
+      "commit": "7aa468e0005fdc2b68ee708eb589d488b5a01f2a",
       "submodule": "packages/tools/acedataHappyHorse",
       "path": ".",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-01/acedataHappyHorse-0.2.5-20261201233942355-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataHappyHorse-0.2.7-20261202080137200-published.json"
     },
     {
       "pluginId": "acedataKimi",
@@ -159,15 +171,15 @@
     },
     {
       "pluginId": "acedataKling",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/KlingFastGPT",
-      "commit": "f4824eb97b9b346dcf4d65d6cc1b0e6bf407213b",
+      "commit": "6fd39916fd7af20fc6f9ff0e7094330433d7757d",
       "submodule": "packages/tools/acedataKling",
       "path": ".",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-02/acedataKling-0.2.4-20261202000844897-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataKling-0.2.5-20261202095237518-published.json"
     },
     {
       "pluginId": "acedataLocalization",
@@ -219,63 +231,63 @@
     },
     {
       "pluginId": "acedataMiniMax",
-      "version": "0.2.4",
+      "version": "0.2.6",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/MiniMaxFastGPT",
-      "commit": "09f0b9943c9fd17389b41f261714cac1a76c1de8",
+      "commit": "67a9677c0098b068a71a73da69113cdbd04ae6a4",
       "submodule": "packages/tools/acedataMiniMax",
       "path": ".",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-02/acedataMiniMax-0.2.4-20261202001319644-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataMiniMax-0.2.6-20261202122116855-published.json"
     },
     {
       "pluginId": "acedataNanoBanana",
-      "version": "0.2.5",
+      "version": "0.2.6",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/NanoBananaFastGPT",
-      "commit": "9ebbe97413f0824504a6f472ceaf32c8840c61e3",
+      "commit": "c30242c8ea2b320ba588a3719f705dbcddb559cf",
       "submodule": "packages/tools/acedataNanoBanana",
       "path": ".",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-01/acedataNanoBanana-0.2.5-20261201233353601-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataNanoBanana-0.2.6-20261202075357334-published.json"
     },
     {
       "pluginId": "acedataOpenAI",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/OpenAIFastGPT",
-      "commit": "fe94d9e8f6a3883ca79bbe72dcc1d38b003a718a",
+      "commit": "ee8bed6e2325e57d0c0e056af1a20df8f1319bd5",
       "submodule": "packages/tools/acedataOpenAI",
       "path": ".",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-02/acedataOpenAI-0.1.1-20261202042514790-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataOpenAI-0.1.2-20261202211606779-published.json"
     },
     {
       "pluginId": "acedataQwenImage",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/QwenImageFastGPT",
-      "commit": "cd5b2f92ba92ec9ed9016aad14ee8f1990af89a4",
+      "commit": "2957be302cc699dfd4198b0c57432936a66bc83a",
       "submodule": "packages/tools/acedataQwenImage",
       "path": ".",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-02/acedataQwenImage-0.2.3-20261202000849107-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataQwenImage-0.2.4-20261202100746753-published.json"
     },
     {
       "pluginId": "acedataSeedance",
-      "version": "0.2.7",
+      "version": "0.2.8",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/SeedanceFastGPT",
-      "commit": "3d73ee9d3325afa9993d67ec2749f6fbcaa1dcc0",
+      "commit": "017f0ad47bf50228f3ca8e3fde673b86f4267242",
       "submodule": "packages/tools/acedataSeedance",
       "path": ".",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-02/acedataSeedance-0.2.7-20261202000853403-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataSeedance-0.2.8-20261202080038640-published.json"
     },
     {
       "pluginId": "acedataSeedream",
@@ -327,27 +339,27 @@
     },
     {
       "pluginId": "acedataVeo",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/VeoFastGPT",
-      "commit": "0470a26315c4815a0e482412eaadbbbc773f62ba",
+      "commit": "f81dffa6d469046db741dccafcb8bee3f510c015",
       "submodule": "packages/tools/acedataVeo",
       "path": ".",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-01/acedataVeo-0.2.4-20261201234132733-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataVeo-0.2.5-20261202082355255-published.json"
     },
     {
       "pluginId": "acedataWan",
-      "version": "0.2.6",
+      "version": "0.2.7",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/WanFastGPT",
-      "commit": "e8426e102c17cc68234f0a823f3124faa0d4003a",
+      "commit": "23d8a1d2250188bcc9db71d543a7e3e33a363653",
       "submodule": "packages/tools/acedataWan",
       "path": ".",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-02/acedataWan-0.2.6-20261202000858179-published.json"
+      "latestPublishEvent": "events/2026-12-02/acedataWan-0.2.7-20261202081936932-published.json"
     },
     {
       "pluginId": "acedataWebExtrator",
