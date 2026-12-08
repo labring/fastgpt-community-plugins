@@ -119,7 +119,7 @@
       "path": "serp/fastgpt",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-05/acedataGoogleSearch-0.1.4-20261205183553809-published.json"
+      "latestPublishEvent": "events/2026-12-08/acedataGoogleSearch-0.1.5-20261208015007773-published.json"
     },
     {
       "pluginId": "acedataGptImage",
