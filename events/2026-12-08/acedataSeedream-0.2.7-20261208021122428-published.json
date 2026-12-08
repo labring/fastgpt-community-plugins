@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataSeedream",
+  "version": "0.2.7",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/MCPs",
+    "commit": "52b24aae4742309272e3d803784dbd70639a595d",
+    "submodule": "packages/tools/acedataGoogleSearch",
+    "path": "seedream/fastgpt"
+  },
+  "package": {
+    "file": "fastgpt.pkg",
+    "sha256": "194096b93243374ea5012532b5c86f7a07f93947e6efa1b6f4158330c1e5907a",
+    "sizeBytes": 680540
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-08T02:11:22.428Z"
+}

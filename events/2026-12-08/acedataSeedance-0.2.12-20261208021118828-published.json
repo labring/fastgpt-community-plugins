@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataSeedance",
+  "version": "0.2.12",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/MCPs",
+    "commit": "52b24aae4742309272e3d803784dbd70639a595d",
+    "submodule": "packages/tools/acedataGoogleSearch",
+    "path": "seedance/fastgpt"
+  },
+  "package": {
+    "file": "fastgpt.pkg",
+    "sha256": "bdd0d7ca6277b38204a55a24ce1b9f9b39371294d6ee70b3bf8ecbf272ea3c56",
+    "sizeBytes": 520428
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-08T02:11:18.828Z"
+}
