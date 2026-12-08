@@ -36,7 +36,7 @@
 
 [submodule "packages/tools/acedataGoogleSearch"]
 	path = packages/tools/acedataGoogleSearch
-	url = https://github.com/AceDataCloud/GoogleSearchFastGPT.git
+	url = https://github.com/AceDataCloud/MCPs
 
 [submodule "packages/tools/acedataGptImage"]
 	path = packages/tools/acedataGptImage
