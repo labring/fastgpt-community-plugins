@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataGrok",
+  "version": "0.2.7",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/MCPs",
+    "commit": "1012d1fda113fad8671ca637cf41a051e33f7b70",
+    "submodule": "packages/tools/acedataGoogleSearch",
+    "path": "grok/fastgpt"
+  },
+  "package": {
+    "file": "fastgpt.pkg",
+    "sha256": "4601666ce483044d45123a4fecea6798437925bcfbf8a0ed03d48aa06e6c44eb",
+    "sizeBytes": 622763
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-08T15:42:36.007Z"
+}

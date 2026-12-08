@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataGptImage",
+  "version": "0.2.13",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/MCPs",
+    "commit": "1012d1fda113fad8671ca637cf41a051e33f7b70",
+    "submodule": "packages/tools/acedataGoogleSearch",
+    "path": "openai/fastgpt"
+  },
+  "package": {
+    "file": "fastgpt.pkg",
+    "sha256": "cac4f1540326d50e07ba2a2e24705665859303f2b9d550034acf8fbfe3a6c622",
+    "sizeBytes": 691375
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-08T15:42:32.069Z"
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataSuno",
+  "version": "0.2.9",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/MCPs",
+    "commit": "1012d1fda113fad8671ca637cf41a051e33f7b70",
+    "submodule": "packages/tools/acedataGoogleSearch",
+    "path": "suno/fastgpt"
+  },
+  "package": {
+    "file": "fastgpt.pkg",
+    "sha256": "9f1fa21b0c559925845add961559c2803c6e67024d27b2c308aefad62329199a",
+    "sizeBytes": 652389
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-08T15:43:18.240Z"
+}

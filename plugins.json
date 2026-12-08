@@ -23,7 +23,7 @@
       "path": "acemusic/fastgpt",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-08/acedataAceMusic-0.2.3-20261208021041346-published.json"
+      "latestPublishEvent": "events/2026-12-08/acedataAceMusic-0.2.4-20261208154214930-published.json"
     },
     {
       "pluginId": "acedataClaude",
@@ -71,7 +71,7 @@
       "path": "fish/fastgpt",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-08/acedataFishAudio-0.2.7-20261208021044802-published.json"
+      "latestPublishEvent": "events/2026-12-08/acedataFishAudio-0.2.8-20261208154219337-published.json"
     },
     {
       "pluginId": "acedataFlux",
@@ -83,7 +83,7 @@
       "path": "flux/fastgpt",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-08/acedataFlux-0.2.6-20261208021048091-published.json"
+      "latestPublishEvent": "events/2026-12-08/acedataFlux-0.2.7-20261208154223963-published.json"
     },
     {
       "pluginId": "acedataGemini",
@@ -119,7 +119,7 @@
       "path": "serp/fastgpt",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-08/acedataGoogleSearch-0.1.5-20261208015007773-published.json"
+      "latestPublishEvent": "events/2026-12-08/acedataGoogleSearch-0.1.6-20261208154227866-published.json"
     },
     {
       "pluginId": "acedataGptImage",
@@ -131,7 +131,7 @@
       "path": "openai/fastgpt",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-08/acedataGptImage-0.2.12-20261208021051481-published.json"
+      "latestPublishEvent": "events/2026-12-08/acedataGptImage-0.2.13-20261208154232069-published.json"
     },
     {
       "pluginId": "acedataGrok",
@@ -143,7 +143,7 @@
       "path": "grok/fastgpt",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-08/acedataGrok-0.2.6-20261208021054643-published.json"
+      "latestPublishEvent": "events/2026-12-08/acedataGrok-0.2.7-20261208154236007-published.json"
     },
     {
       "pluginId": "acedataHappyHorse",
@@ -155,7 +155,7 @@
       "path": "happyhorse/fastgpt",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-08/acedataHappyHorse-0.2.10-20261208021057737-published.json"
+      "latestPublishEvent": "events/2026-12-08/acedataHappyHorse-0.2.11-20261208154240348-published.json"
     },
     {
       "pluginId": "acedataKimi",
@@ -179,7 +179,7 @@
       "path": "kling/fastgpt",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-08/acedataKling-0.2.8-20261208021101217-published.json"
+      "latestPublishEvent": "events/2026-12-08/acedataKling-0.2.9-20261208154246966-published.json"
     },
     {
       "pluginId": "acedataLocalization",
@@ -215,7 +215,7 @@
       "path": "midjourney/fastgpt",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-08/acedataMidjourney-0.2.6-20261208021105002-published.json"
+      "latestPublishEvent": "events/2026-12-08/acedataMidjourney-0.2.7-20261208154253156-published.json"
     },
     {
       "pluginId": "acedataMiMo",
@@ -239,7 +239,7 @@
       "path": "minimax/fastgpt",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-08/acedataMiniMax-0.2.8-20261208021108927-published.json"
+      "latestPublishEvent": "events/2026-12-08/acedataMiniMax-0.2.9-20261208154257693-published.json"
     },
     {
       "pluginId": "acedataNanoBanana",
@@ -251,7 +251,7 @@
       "path": "nanobanana/fastgpt",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-08/acedataNanoBanana-0.2.10-20261208021112318-published.json"
+      "latestPublishEvent": "events/2026-12-08/acedataNanoBanana-0.2.11-20261208154301975-published.json"
     },
     {
       "pluginId": "acedataOpenAI",
@@ -275,7 +275,7 @@
       "path": "qwen-image/fastgpt",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-08/acedataQwenImage-0.2.5-20261208021115476-published.json"
+      "latestPublishEvent": "events/2026-12-08/acedataQwenImage-0.2.6-20261208154306050-published.json"
     },
     {
       "pluginId": "acedataSeedance",
@@ -287,7 +287,7 @@
       "path": "seedance/fastgpt",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-08/acedataSeedance-0.2.12-20261208021118828-published.json"
+      "latestPublishEvent": "events/2026-12-08/acedataSeedance-0.2.13-20261208154309972-published.json"
     },
     {
       "pluginId": "acedataSeedream",
@@ -299,7 +299,7 @@
       "path": "seedream/fastgpt",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-08/acedataSeedream-0.2.7-20261208021122428-published.json"
+      "latestPublishEvent": "events/2026-12-08/acedataSeedream-0.2.8-20261208154313949-published.json"
     },
     {
       "pluginId": "acedataShortUrl",
@@ -323,7 +323,7 @@
       "path": "suno/fastgpt",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-08/acedataSuno-0.2.8-20261208021125801-published.json"
+      "latestPublishEvent": "events/2026-12-08/acedataSuno-0.2.9-20261208154318240-published.json"
     },
     {
       "pluginId": "acedataTripo",
@@ -347,7 +347,7 @@
       "path": "veo/fastgpt",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-08/acedataVeo-0.2.6-20261208021128843-published.json"
+      "latestPublishEvent": "events/2026-12-08/acedataVeo-0.2.7-20261208154322140-published.json"
     },
     {
       "pluginId": "acedataWan",
@@ -359,7 +359,7 @@
       "path": "wan/fastgpt",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-08/acedataWan-0.2.9-20261208021132168-published.json"
+      "latestPublishEvent": "events/2026-12-08/acedataWan-0.2.10-20261208154326085-published.json"
     },
     {
       "pluginId": "acedataWebExtrator",
