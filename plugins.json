@@ -950,6 +950,17 @@
       "latestPublishEvent": "events/2026-07-14/posthog-0.1.0-20260714203010524-published.json"
     },
     {
+      "pluginId": "promptEfficiently",
+      "version": "0.1.0",
+      "type": "tool",
+      "source": "https://github.com/promptefficiently/fastgpt-plugin-promptEfficiently",
+      "commit": "13cea532135d13b29de291f35b3fd85bb3f48a38",
+      "submodule": "packages/tools/promptEfficiently",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "qdrantVectorStore",
       "version": "0.1.0",
       "type": "tool",
