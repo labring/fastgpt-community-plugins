@@ -206,18 +206,6 @@
       "latestPublishEvent": "events/2026-12-02/acedataMaestro-0.1.0-20261202005741585-published.json"
     },
     {
-      "pluginId": "acedataMidjourney",
-      "version": "0.2.7",
-      "type": "tool",
-      "source": "https://github.com/AceDataCloud/MCPs",
-      "commit": "1012d1fda113fad8671ca637cf41a051e33f7b70",
-      "submodule": "packages/tools/acedataGoogleSearch",
-      "path": "midjourney/fastgpt",
-      "status": "active",
-      "support": "community",
-      "latestPublishEvent": "events/2026-12-08/acedataMidjourney-0.2.7-20261208154253156-published.json"
-    },
-    {
       "pluginId": "acedataMiMo",
       "version": "0.1.0",
       "type": "tool",
@@ -228,6 +216,18 @@
       "status": "active",
       "support": "community",
       "latestPublishEvent": "events/2026-12-02/acedataMiMo-0.1.0-20261202004214449-published.json"
+    },
+    {
+      "pluginId": "acedataMidjourney",
+      "version": "0.2.7",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/MCPs",
+      "commit": "1012d1fda113fad8671ca637cf41a051e33f7b70",
+      "submodule": "packages/tools/acedataGoogleSearch",
+      "path": "midjourney/fastgpt",
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-08/acedataMidjourney-0.2.7-20261208154253156-published.json"
     },
     {
       "pluginId": "acedataMiniMax",
@@ -458,6 +458,17 @@
       "latestPublishEvent": "events/2026-07-15/browserless-0.1.0-20260715014027182-published.json"
     },
     {
+      "pluginId": "caibaoctAshare",
+      "version": "9.0.0",
+      "type": "tool",
+      "source": "https://github.com/walkinginw/caibaoct",
+      "commit": "be8d491a4a9d08180797bffaeabfa97ccf6a19db",
+      "submodule": "packages/tools/caibaoctAshare",
+      "path": "fastgpt",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "calendly",
       "version": "0.1.0",
       "type": "tool",
@@ -602,18 +613,6 @@
       "latestPublishEvent": "events/2026-07-14/datadog-0.1.0-20260714140856480-published.json"
     },
     {
-      "pluginId": "deepl",
-      "version": "0.1.0",
-      "type": "tool",
-      "source": "https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-deepl",
-      "commit": "d3bad64dbec5dc0c8418cad7a317a7b6e40155cb",
-      "submodule": "packages/tools/deepl",
-      "path": ".",
-      "status": "active",
-      "support": "community",
-      "latestPublishEvent": "events/2026-07-15/deepl-0.1.0-20260715001937087-published.json"
-    },
-    {
       "pluginId": "deepSeekSearch",
       "version": "0.1.1",
       "type": "tool",
@@ -636,6 +635,18 @@
       "status": "active",
       "support": "community",
       "latestPublishEvent": "events/2026-12-01/deepSeekTools-1.0.0-20261201024057267-published.json"
+    },
+    {
+      "pluginId": "deepl",
+      "version": "0.1.0",
+      "type": "tool",
+      "source": "https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-deepl",
+      "commit": "d3bad64dbec5dc0c8418cad7a317a7b6e40155cb",
+      "submodule": "packages/tools/deepl",
+      "path": ".",
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-07-15/deepl-0.1.0-20260715001937087-published.json"
     },
     {
       "pluginId": "discord",

@@ -86,6 +86,10 @@
 	path = packages/tools/browserless
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-browserless
 
+[submodule "packages/tools/caibaoctAshare"]
+	path = packages/tools/caibaoctAshare
+	url = https://github.com/walkinginw/caibaoct.git
+
 [submodule "packages/tools/calendly"]
 	path = packages/tools/calendly
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-calendly.git
@@ -135,10 +139,6 @@
 	path = packages/tools/datadog
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-datadog.git
 
-[submodule "packages/tools/deepl"]
-	path = packages/tools/deepl
-	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-deepl.git
-
 [submodule "packages/tools/deepSeekSearch"]
 	path = packages/tools/deepSeekSearch
 	url = https://github.com/c121914yu/fastgpt-plugin-deepseek-search.git
@@ -146,6 +146,10 @@
 [submodule "packages/tools/deepSeekTools"]
 	path = packages/tools/deepSeekTools
 	url = https://github.com/c121914yu/fastgpt-plugin-deepseek-tools.git
+
+[submodule "packages/tools/deepl"]
+	path = packages/tools/deepl
+	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-deepl.git
 
 [submodule "packages/tools/discord"]
 	path = packages/tools/discord
