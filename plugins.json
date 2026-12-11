@@ -50,6 +50,17 @@
       "latestPublishEvent": "events/2026-12-01/acedataDeepSeek-0.1.0-20261201225516358-published.json"
     },
     {
+      "pluginId": "acedataDreamina",
+      "version": "0.1.2",
+      "type": "tool",
+      "source": "https://github.com/AceDataCloud/DreaminaFastGPT",
+      "commit": "b645a67c41bd91d2be67fa615509e54010f25730",
+      "submodule": "packages/tools/acedataDreamina",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "acedataFaceTransform",
       "version": "0.1.2",
       "type": "tool",
