@@ -638,6 +638,17 @@
       "latestPublishEvent": "events/2026-12-01/deepSeekTools-1.0.0-20261201024057267-published.json"
     },
     {
+      "pluginId": "desearchFastgptIntegration",
+      "version": "0.1.0",
+      "type": "tool",
+      "source": "https://github.com/Desearch-ai/desearch-fastgpt-plugin",
+      "commit": "986391a11e1def3757b5c712087e592501657ac8",
+      "submodule": "packages/tools/desearchFastgptIntegration",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "discord",
       "version": "0.1.0",
       "type": "tool",
