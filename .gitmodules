@@ -38,6 +38,11 @@
 	path = packages/tools/acedataMaestro
 	url = https://github.com/AceDataCloud/MaestroFastGPT.git
 
+[submodule "packages/tools/acedataMCPs"]
+	path = packages/tools/acedataMCPs
+	url = https://github.com/AceDataCloud/MCPs
+	shallow = true
+
 [submodule "packages/tools/acedataMiMo"]
 	path = packages/tools/acedataMiMo
 	url = https://github.com/AceDataCloud/MiMoFastGPT.git
