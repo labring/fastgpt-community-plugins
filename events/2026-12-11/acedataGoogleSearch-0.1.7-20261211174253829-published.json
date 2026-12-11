@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataGoogleSearch",
+  "version": "0.1.7",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/MCPs",
+    "commit": "7a0988d3a83f8975a7f52f9e489765b7770aaa93",
+    "submodule": "packages/tools/acedataMCPs",
+    "path": "serp/fastgpt"
+  },
+  "package": {
+    "file": "fastgpt.pkg",
+    "sha256": "b97f18f8086f5e1632713efc32a515867b1cdf8835626318ac0e2642dded26f1",
+    "sizeBytes": 519060
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-11T17:42:53.829Z"
+}
