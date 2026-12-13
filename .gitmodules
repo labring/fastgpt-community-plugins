@@ -91,6 +91,10 @@
 	path = packages/tools/browserless
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-browserless
 
+[submodule "packages/tools/caibaoctAshare"]
+	path = packages/tools/caibaoctAshare
+	url = https://github.com/walkinginw/caibaoct.git
+
 [submodule "packages/tools/calendly"]
 	path = packages/tools/calendly
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-calendly.git
