@@ -351,10 +351,10 @@
     },
     {
       "pluginId": "acedataWan",
-      "version": "0.2.11",
+      "version": "0.2.12",
       "type": "tool",
       "source": "https://github.com/AceDataCloud/MCPs",
-      "commit": "aadb6baca5e925524c2365539606de06be349fc3",
+      "commit": "61bc558dd522941f645a2f27325d7e0a55c2278d",
       "submodule": "packages/tools/acedataWan",
       "path": "wan/fastgpt",
       "status": "active",
