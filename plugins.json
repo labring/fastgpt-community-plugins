@@ -465,8 +465,9 @@
       "commit": "dde876273be18619e45291f8155a0f59ecd17713",
       "submodule": "packages/tools/caibaoctAshare",
       "path": "fastgpt",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-13/caibaoctAshare-9.0.0-20261213094758756-published.json"
     },
     {
       "pluginId": "calendly",

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "caibaoctAshare",
+  "version": "9.0.0",
+  "source": {
+    "repo": "https://github.com/walkinginw/caibaoct",
+    "commit": "dde876273be18619e45291f8155a0f59ecd17713",
+    "submodule": "packages/tools/caibaoctAshare",
+    "path": "fastgpt"
+  },
+  "package": {
+    "file": "fastgpt.pkg",
+    "sha256": "e19fa1833788b4bba6323f71ddaf0b2aeaa80fe3cd48b1bf1ab47b444182fcdc",
+    "sizeBytes": 81942
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-13T09:47:58.756Z"
+}
