@@ -57,8 +57,9 @@
       "commit": "b645a67c41bd91d2be67fa615509e54010f25730",
       "submodule": "packages/tools/acedataDreamina",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-15/acedataDreamina-0.1.2-20261215102242165-published.json"
     },
     {
       "pluginId": "acedataFaceTransform",

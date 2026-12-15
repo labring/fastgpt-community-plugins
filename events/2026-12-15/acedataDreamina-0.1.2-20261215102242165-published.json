@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "acedataDreamina",
+  "version": "0.1.2",
+  "source": {
+    "repo": "https://github.com/AceDataCloud/DreaminaFastGPT",
+    "commit": "b645a67c41bd91d2be67fa615509e54010f25730",
+    "submodule": "packages/tools/acedataDreamina",
+    "path": "."
+  },
+  "package": {
+    "file": "acedataDreamina.pkg",
+    "sha256": "2847bc3ab0e2419b1a1953cfc6dd0519713404cf1fab1e66e5a776cb406893df",
+    "sizeBytes": 122015
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-15T10:22:42.165Z"
+}
