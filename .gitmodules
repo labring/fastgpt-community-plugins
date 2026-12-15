@@ -59,9 +59,19 @@
 	path = packages/tools/acedataShortUrl
 	url = https://github.com/AceDataCloud/ShortURLFastGPT.git
 
+[submodule "packages/tools/acedataSuno"]
+	path = packages/tools/acedataSuno
+	url = https://github.com/AceDataCloud/MCPs
+	shallow = true
+
 [submodule "packages/tools/acedataTripo"]
 	path = packages/tools/acedataTripo
 	url = https://github.com/AceDataCloud/TripoFastGPT.git
+
+[submodule "packages/tools/acedataWan"]
+	path = packages/tools/acedataWan
+	url = https://github.com/AceDataCloud/MCPs
+	shallow = true
 
 [submodule "packages/tools/acedataWebExtrator"]
 	path = packages/tools/acedataWebExtrator
@@ -333,8 +343,3 @@
 [submodule "packages/tools/zendesk"]
 	path = packages/tools/zendesk
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-zendesk.git
-
-[submodule "packages/tools/acedataSuno"]
-	path = packages/tools/acedataSuno
-	url = https://github.com/AceDataCloud/MCPs
-	shallow = true
