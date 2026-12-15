@@ -183,6 +183,13 @@ pnpm run revoke -- --plugin <pluginId> --reason broken --details "Fails current 
 
 6. 使用 `plugin-review` skill 检查固定 commit 的插件，并将问题或可发布性 verdict 作为 GitHub PR comment 发出。不要把 review verdict JSON 提交进本仓库。
 
+## 版本更新规范
+
+FastGPT Marketplace 原生支持同 `pluginId + version` 原地覆盖更新（自动更新资源并失效缓存）。为避免历史小版本过多：
+
+- **纯修复/维护类更新**（修 bug、更换图标/Logo、修改文档、升级依赖等），且**没有新增功能**、原版本没有保留必要时：**不要递增版本号**。在 `plugins.json` 中保持原 `version` 不变，只更新 `commit`（及 submodule 指针）并将 `status` 设为 `"pending"`，由 Marketplace 原地覆盖同版本包。
+- **新功能或破坏性更新**（新增模型、新增工具/能力、新增参数，或旧版本仍有必要保留的场景）：按 SemVer 正常发布新版本号。
+
 ## AI Skills
 
 本仓库刻意把带判断性的审核和摘要工作放在 Codex skills 中：

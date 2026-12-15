@@ -183,6 +183,13 @@ Community plugin source code should live in its own repository. This registry on
 
 6. Use the `plugin-review` skill to inspect the pinned plugin and post findings or a publishability verdict as a GitHub PR comment. Do not commit review verdict JSON into this repository.
 
+## Versioning Policy
+
+FastGPT Marketplace supports overwriting an existing `pluginId + version` in place (replacing assets and invalidating cache automatically). To avoid accumulating unnecessary patch versions:
+
+- **Maintenance / fix-only updates** (bug fixes, icon/logo replacements, documentation updates, dependency bumps) that introduce **no new user-facing features** and where the previous version does not need to be retained: **do not bump `version`**. Keep the existing `version`, update `commit` (and the submodule pointer), and set `status` to `"pending"` in `plugins.json` so Marketplace overwrites the same version in place.
+- **Feature or breaking updates** (new models, new tools/actions, new capabilities, or breaking changes where users may still need the older version): bump `version` normally following SemVer.
+
 ## AI Skills
 
 This repository intentionally keeps subjective review and summary work in Codex skills:

@@ -36,8 +36,16 @@ Do not approve a logo from its filename or existence alone. Inspect its visible 
 ## Verdict Rules
 
 - `pass`: deterministic gates and the logo inspection pass, and no blocking policy risk is found.
-- `warn`: deterministic gates pass but maintenance, license, dependency, network, or usability risk needs human review before publish.
+- `warn`: deterministic gates pass but maintenance, license, dependency, network, usability, or unnecessary version-bump risk needs human review before publish.
 - `fail`: deterministic gates or the logo inspection fail, source/commit mismatch exists, package cannot be built, or blocking policy risk is found.
+
+### Version Bump Hygiene (Updates to Existing Plugins)
+
+FastGPT Marketplace supports overwriting an existing `pluginId + version` in place. When reviewing an update to an existing plugin:
+
+- If the change is **maintenance/fix-only** (bug fix, icon/logo swap, docs/README update, dependency bump) with **no new user-facing features** and no reason to keep the previous version, the PR should **keep the existing `version`**, update `commit`, and set `status: "pending"`.
+- If such a fix-only PR unnecessarily bumps `version`, mark the verdict as `warn` (`Needs human review`) and ask the contributor to reuse the existing version instead of publishing a new one.
+- New plugins, new features (e.g. new models/tools/parameters), or breaking changes that warrant keeping the previous version should bump `version` normally.
 
 Never use `pass` to mean the plugin is feature-complete, bug-free, or officially maintained.
 
