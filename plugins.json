@@ -371,7 +371,7 @@
       "path": "wan/fastgpt",
       "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-08/acedataWan-0.2.10-20261208154326085-published.json"
+      "latestPublishEvent": "events/2026-12-15/acedataWan-0.2.12-20261215102718020-published.json"
     },
     {
       "pluginId": "acedataWebExtrator",
