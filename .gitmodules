@@ -276,6 +276,10 @@
 	path = packages/tools/posthog
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-posthog.git
 
+[submodule "packages/tools/primitiveRun"]
+	path = packages/tools/primitiveRun
+	url = https://github.com/primitivesystemsdev/fastgpt-primitive-run.git
+
 [submodule "packages/tools/qdrantVectorStore"]
 	path = packages/tools/qdrantVectorStore
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-qdrantVectorStore.git
