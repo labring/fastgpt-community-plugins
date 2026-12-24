@@ -1094,6 +1094,17 @@
       "latestPublishEvent": "events/2026-07-08/telegramBot-0.1.0-20260708091318692-published.json"
     },
     {
+      "pluginId": "tinyfish",
+      "version": "0.0.1",
+      "type": "tool",
+      "source": "https://github.com/KeithZhai/fastgpt-plugin-tinyfish",
+      "commit": "a3eb530ce94a63109390a2dd983c166e8f438c46",
+      "submodule": "packages/tools/tinyfish",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "trello",
       "version": "0.1.0",
       "type": "tool",

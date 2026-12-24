@@ -316,6 +316,10 @@
 	path = packages/tools/telegramBot
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-telegramBot.git
 
+[submodule "packages/tools/tinyfish"]
+	path = packages/tools/tinyfish
+	url = https://github.com/KeithZhai/fastgpt-plugin-tinyfish.git
+
 [submodule "packages/tools/trello"]
 	path = packages/tools/trello
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-trello.git
