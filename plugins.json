@@ -1101,8 +1101,9 @@
       "commit": "a3eb530ce94a63109390a2dd983c166e8f438c46",
       "submodule": "packages/tools/tinyfish",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-25/tinyfish-0.0.1-20261225012019311-published.json"
     },
     {
       "pluginId": "trello",
