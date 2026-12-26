@@ -222,6 +222,10 @@
 	path = packages/tools/hubspot
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-hubspot.git
 
+[submodule "packages/tools/jevRouter"]
+	path = packages/tools/jevRouter
+	url = https://github.com/TokenRhythm/jev-router.git
+
 [submodule "packages/tools/jira"]
 	path = packages/tools/jira
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-jira.git
