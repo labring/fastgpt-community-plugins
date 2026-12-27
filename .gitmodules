@@ -190,6 +190,10 @@
 	path = packages/tools/figma
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-figma.git
 
+[submodule "packages/tools/genmagic"]
+	path = packages/tools/genmagic
+	url = https://github.com/founden-bot/fastgpt-plugin-genmagic
+
 [submodule "packages/tools/gitlab"]
 	path = packages/tools/gitlab
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-gitlab.git
