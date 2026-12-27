@@ -726,7 +726,7 @@
       "version": "0.1.0",
       "type": "tool",
       "source": "https://github.com/founden-bot/fastgpt-plugin-genmagic",
-      "commit": "475bbe8ae76f74d7b7d714f706afa6a130612b9e",
+      "commit": "84c9c1ddde0983b009b11509ecde233fa645cb03",
       "submodule": "packages/tools/genmagic",
       "path": ".",
       "status": "pending",
