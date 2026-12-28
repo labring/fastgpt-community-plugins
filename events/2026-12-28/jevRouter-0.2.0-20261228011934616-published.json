@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "jevRouter",
+  "version": "0.2.0",
+  "source": {
+    "repo": "https://github.com/TokenRhythm/jev-router",
+    "commit": "f42694aaffa39e30ac4a206faf14104bb743b3df",
+    "submodule": "packages/tools/jevRouter",
+    "path": "integrations/fastgpt"
+  },
+  "package": {
+    "file": "fastgpt.pkg",
+    "sha256": "fc2a43e9e22b33d75de4020b3a17dc91ad2b38a52ee5c641308519cd8af14881",
+    "sizeBytes": 37876
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-28T01:19:34.616Z"
+}
