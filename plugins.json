@@ -818,6 +818,17 @@
       "latestPublishEvent": "events/2026-07-08/hubspot-0.1.0-20260708085854734-published.json"
     },
     {
+      "pluginId": "jevRouter",
+      "version": "0.2.0",
+      "type": "tool",
+      "source": "https://github.com/TokenRhythm/jev-router",
+      "commit": "f42694aaffa39e30ac4a206faf14104bb743b3df",
+      "submodule": "packages/tools/jevRouter",
+      "path": "integrations/fastgpt",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "jira",
       "version": "0.1.0",
       "type": "tool",
