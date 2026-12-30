@@ -729,9 +729,9 @@
       "commit": "cb4350315cfd0c2e2ec929665231568435160edd",
       "submodule": "packages/tools/genmagic",
       "path": ".",
-      "status": "pending",
+      "status": "active",
       "support": "community",
-      "latestPublishEvent": "events/2026-12-30/genmagic-0.1.0-20261230011916510-published.json"
+      "latestPublishEvent": "events/2026-12-30/genmagic-0.1.0-20261230025450522-published.json"
     },
     {
       "pluginId": "gitlab",
