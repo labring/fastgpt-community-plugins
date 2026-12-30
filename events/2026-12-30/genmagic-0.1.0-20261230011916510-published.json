@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "genmagic",
+  "version": "0.1.0",
+  "source": {
+    "repo": "https://github.com/founden-bot/fastgpt-plugin-genmagic",
+    "commit": "84c9c1ddde0983b009b11509ecde233fa645cb03",
+    "submodule": "packages/tools/genmagic",
+    "path": "."
+  },
+  "package": {
+    "file": "genmagic.pkg",
+    "sha256": "70785cc59db5c2259f8dc3693039987a322b091334012e7a132e78a46e966243",
+    "sizeBytes": 50349
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-30T01:19:16.510Z"
+}
