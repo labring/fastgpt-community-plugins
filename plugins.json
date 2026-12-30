@@ -446,6 +446,17 @@
       "latestPublishEvent": "events/2026-07-14/asana-0.1.0-20260714011527760-published.json"
     },
     {
+      "pluginId": "automatio",
+      "version": "0.1.0",
+      "type": "tool",
+      "source": "https://github.com/automatio-co/fastgpt-plugin-automatio",
+      "commit": "f9192dbbb50749bb8bedc2b8592f868db7451c6d",
+      "submodule": "packages/tools/automatio",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "box",
       "version": "0.1.0",
       "type": "tool",
