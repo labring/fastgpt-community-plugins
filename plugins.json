@@ -722,6 +722,17 @@
       "latestPublishEvent": "events/2026-07-15/figma-0.1.0-20260715052412702-published.json"
     },
     {
+      "pluginId": "genmagic",
+      "version": "0.1.0",
+      "type": "tool",
+      "source": "https://github.com/founden-bot/fastgpt-plugin-genmagic",
+      "commit": "84c9c1ddde0983b009b11509ecde233fa645cb03",
+      "submodule": "packages/tools/genmagic",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "gitlab",
       "version": "0.1.0",
       "type": "tool",
