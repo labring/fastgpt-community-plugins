@@ -97,6 +97,10 @@
 	path = packages/tools/asana
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-asana.git
 
+[submodule "packages/tools/automatio"]
+	path = packages/tools/automatio
+	url = https://github.com/automatio-co/fastgpt-plugin-automatio
+
 [submodule "packages/tools/box"]
 	path = packages/tools/box
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-box.git
