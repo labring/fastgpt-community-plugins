@@ -453,8 +453,9 @@
       "commit": "f9192dbbb50749bb8bedc2b8592f868db7451c6d",
       "submodule": "packages/tools/automatio",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2026-12-31/automatio-0.1.0-20261231011938418-published.json"
     },
     {
       "pluginId": "box",

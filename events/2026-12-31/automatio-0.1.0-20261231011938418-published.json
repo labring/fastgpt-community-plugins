@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "eventType": "published",
+  "pluginId": "automatio",
+  "version": "0.1.0",
+  "source": {
+    "repo": "https://github.com/automatio-co/fastgpt-plugin-automatio",
+    "commit": "f9192dbbb50749bb8bedc2b8592f868db7451c6d",
+    "submodule": "packages/tools/automatio",
+    "path": "."
+  },
+  "package": {
+    "file": "automatio.pkg",
+    "sha256": "4b4dfe7d2fcbfe5f6fa8ee8493c2c5c7391af8a46f4d0e57f7b7bab1ae9c02d4",
+    "sizeBytes": 86522
+  },
+  "review": {
+    "verdict": "pass",
+    "summary": "Automated publish after merge. PR review evidence remains in GitHub comments, and deterministic publish gates passed in this workflow.",
+    "generatedAt": null
+  },
+  "marketplace": {
+    "releaseId": null,
+    "uploaded": true,
+    "visibility": "listed"
+  },
+  "actor": "FinleyGe",
+  "createdAt": "2026-12-31T01:19:38.418Z"
+}
