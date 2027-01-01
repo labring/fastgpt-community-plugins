@@ -885,8 +885,9 @@
       "commit": "ee8feb6907e00396dcad9af4e6bdec158f76c063",
       "submodule": "packages/tools/linkdigest",
       "path": ".",
-      "status": "pending",
-      "support": "community"
+      "status": "active",
+      "support": "community",
+      "latestPublishEvent": "events/2027-01-01/linkdigest-0.1.0-20270101120457194-published.json"
     },
     {
       "pluginId": "mailchimp",
