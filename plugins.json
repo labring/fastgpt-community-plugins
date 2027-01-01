@@ -878,6 +878,17 @@
       "latestPublishEvent": "events/2026-07-09/linear-0.1.0-20260709061428509-published.json"
     },
     {
+      "pluginId": "linkdigest",
+      "version": "0.1.0",
+      "type": "tool",
+      "source": "https://github.com/jcaiagent7143-ui/fastgpt-plugin-linkdigest",
+      "commit": "ee8feb6907e00396dcad9af4e6bdec158f76c063",
+      "submodule": "packages/tools/linkdigest",
+      "path": ".",
+      "status": "pending",
+      "support": "community"
+    },
+    {
       "pluginId": "mailchimp",
       "version": "0.1.0",
       "type": "tool",

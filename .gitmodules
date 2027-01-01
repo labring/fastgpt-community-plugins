@@ -242,6 +242,10 @@
 	path = packages/tools/linear
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-linear.git
 
+[submodule "packages/tools/linkdigest"]
+	path = packages/tools/linkdigest
+	url = https://github.com/jcaiagent7143-ui/fastgpt-plugin-linkdigest
+
 [submodule "packages/tools/mailchimp"]
 	path = packages/tools/mailchimp
 	url = https://github.com/Finley-Agent-Zhuazhua/fastgpt-plugin-mailchimp.git
